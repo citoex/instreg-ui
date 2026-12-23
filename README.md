@@ -1,3 +1,9 @@
+# Institutional regionalism · Empirical research branch
+
+[Open the research guide](research/validation/README.md) for the evidence, backtest and offline viewer. Run `node research/validation/build.cjs Instreg_Validation.html` from the repository root. The research code uses built-in Node modules and leaves the original React calculator unchanged.
+
+## Original application
+
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ## Available Scripts

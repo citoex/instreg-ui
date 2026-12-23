@@ -1,0 +1,418 @@
+{
+  "version": "0.1.0",
+  "revision": "3e1f66a3a97fbf877e9a30e2f6a3c47d438f055d",
+  "freeze": "2020-06-30",
+  "audit": "2026-12-23",
+  "legacyNames": {
+    "AU": "Австралия",
+    "BN": "Бруней Даруссалам",
+    "CA": "Канада",
+    "CL": "Чили",
+    "CN": "Китай",
+    "ID": "Индонезия",
+    "JP": "Япония",
+    "KH": "Камбоджа",
+    "KR": "Республика Корея",
+    "LA": "Лаос",
+    "MM": "Мьянма",
+    "MX": "Мексика",
+    "MY": "Малайзия",
+    "NZ": "Новая Зеландия",
+    "PE": "Перу",
+    "PH": "Филиппины",
+    "SG": "Сингапур",
+    "TH": "Таиланд",
+    "US": "США",
+    "VN": "Вьетнам"
+  },
+  "episodes": [
+    {
+      "id": "ANZ",
+      "alias": "AANZFTA",
+      "family": "AANZ",
+      "anchor": "AU",
+      "signed": "2009-02-27",
+      "links": {
+        "2010-01-01": "BN MY MM NZ PH SG VN",
+        "2010-03-12": "TH",
+        "2011-01-01": "LA",
+        "2011-01-04": "KH",
+        "2012-01-10": "ID"
+      },
+      "refs": [
+        "AANZ"
+      ]
+    },
+    {
+      "id": "TPP",
+      "alias": "Original TPP",
+      "family": "TPP",
+      "anchor": "AU",
+      "signed": "2016-02-04",
+      "links": {
+        "pending": "BN CA CL JP MY MX NZ PE SG US VN"
+      },
+      "refs": [
+        "TPP",
+        "AUS"
+      ],
+      "absentThrough": "2020-06-30",
+      "note": "Original instrument never entered into force. Later CPTPP outcomes belong to another instrument."
+    },
+    {
+      "id": "PAC",
+      "alias": "PACER Plus",
+      "family": "PAC",
+      "anchor": "AU",
+      "signed": "2017-06-14",
+      "links": {
+        "2020-12-13": "CK KI NZ NU WS SB TO",
+        "2022-04-03": "TV",
+        "2022-10-11": "VU",
+        "pending": "NR"
+      },
+      "refs": [
+        "PAC",
+        "NAU"
+      ],
+      "lateSignatures": {
+        "VU": "2017-09-07"
+      },
+      "absentThrough": "2026-12-23",
+      "note": "New Zealand is included in the full instrument. The island check below excludes New Zealand."
+    },
+    {
+      "id": "CPT",
+      "alias": "Original CPTPP",
+      "family": "TPP",
+      "anchor": "AU",
+      "signed": "2018-03-08",
+      "links": {
+        "2018-12-30": "CA JP MX NZ SG",
+        "2019-01-14": "VN",
+        "2021-09-19": "PE",
+        "2022-11-29": "MY",
+        "2023-02-21": "CL",
+        "2023-07-12": "BN"
+      },
+      "refs": [
+        "CPT",
+        "AUS",
+        "UD"
+      ]
+    },
+    {
+      "id": "RCEP",
+      "alias": "RCEP",
+      "family": "RCEP",
+      "anchor": "JP",
+      "signed": "2020-11-15",
+      "links": {
+        "2022-01-01": "AU BN KH LA NZ SG TH VN CN",
+        "2022-02-01": "KR",
+        "2022-03-18": "MY",
+        "2023-01-02": "ID",
+        "2023-06-02": "PH",
+        "pending": "MM"
+      },
+      "refs": [
+        "R0",
+        "RJ",
+        "RM"
+      ],
+      "absentThrough": "2026-12-23",
+      "note": "Japan-facing application only. A Myanmar relationship with a different partner would be a separate observation."
+    },
+    {
+      "id": "PAS",
+      "alias": "Pacific Alliance–Singapore",
+      "family": "PAS",
+      "anchor": "SG",
+      "signed": "2022-01-26",
+      "links": {
+        "2025-05-03": "CL PE",
+        "pending": "CO MX"
+      },
+      "refs": [
+        "S0",
+        "SD"
+      ],
+      "absentThrough": "2025-05-03",
+      "note": "Only the opening cohort is needed for all four horizons. Later status is outside this coding window."
+    },
+    {
+      "id": "UK",
+      "alias": "UK accession to CPTPP",
+      "family": "TPP",
+      "anchor": "GB",
+      "signed": "2023-07-16",
+      "links": {
+        "2024-12-15": "BN CL JP MY NZ PE SG VN",
+        "2024-12-24": "AU",
+        "2026-06-22": "MX",
+        "2026-09-01": "CA"
+      },
+      "refs": [
+        "U0",
+        "UX",
+        "U8",
+        "CA"
+      ],
+      "note": "The UK register and parliamentary evidence govern the main coding. Consult the alternative depositary dates in the sensitivity test."
+    }
+  ],
+  "alternateUK": {
+    "AU": "2025-12-24",
+    "BN": "2025-02-12"
+  },
+  "fallbackChecks": {
+    "CA": "2021-04-01",
+    "MX": "2021-06-01"
+  },
+  "islands": {
+    "cohort": "CK FJ FM KI MH NR NU PW WS SB TO TV VU",
+    "preferenceList": "CK FM FJ KI MH NR NU SB WS TO TV VU",
+    "refs": [
+      "SPA",
+      "PAC",
+      "NAU"
+    ]
+  },
+  "milestones": {
+    "RCEP": {
+      "article": "20.6",
+      "pools": [
+        {
+          "label": "ASEAN",
+          "n": 10,
+          "k": 6,
+          "approvals": "BN KH LA SG TH VN"
+        },
+        {
+          "label": "Other signatories",
+          "n": 5,
+          "k": 3,
+          "approvals": "AU CN JP NZ"
+        }
+      ],
+      "threshold": "2021-11-02",
+      "delayDays": 60,
+      "refs": [
+        "RT",
+        "RD",
+        "RA",
+        "RJ"
+      ]
+    },
+    "PAS": {
+      "article": "25.3(4)",
+      "pools": [
+        {
+          "label": "Pacific Alliance partners",
+          "n": 4,
+          "k": 2,
+          "approvals": "CL PE"
+        }
+      ],
+      "required": "SG",
+      "fallbackMonths": 24,
+      "threshold": "2025-03-04",
+      "delayDays": 60,
+      "approximation": "Chile ratification date used as a proxy for receipt of the final qualifying notice.",
+      "refs": [
+        "ST",
+        "SD",
+        "S0"
+      ]
+    },
+    "UK": {
+      "article": "21(2)",
+      "pools": [
+        {
+          "label": "Existing parties",
+          "n": 11,
+          "k": 6,
+          "approvals": "BN CL JP MY NZ PE SG VN"
+        }
+      ],
+      "required": "GB",
+      "fallbackMonths": 15,
+      "threshold": "2024-08-28",
+      "domestic": "2024-05-16",
+      "unanimous": "2026-07-03",
+      "delayDays": 60,
+      "refs": [
+        "UT",
+        "UD",
+        "UK6",
+        "CA",
+        "UX",
+        "U8"
+      ]
+    }
+  },
+  "sources": {
+    "AANZ": [
+      "Australian DFAT · AANZFTA chronology",
+      "https://www.dfat.gov.au/trade/agreements/in-force/aanzfta/Pages/asean-australia-new-zealand-fta-timeline",
+      "Signature and staged entry, 2009–12. Dates refer to the original instrument."
+    ],
+    "TPP": [
+      "New Zealand MFAT · TPP depositary",
+      "https://www.mfat.govt.nz/en/about-us/who-we-are/treaties/trans-pacific-partnership-agreement-tpp",
+      "The twelve signatories and the US notice in 2017. For non-entry see also DFAT below."
+    ],
+    "AUS": [
+      "Australian DFAT · CPTPP",
+      "https://www.dfat.gov.au/trade/agreements/in-force/cptpp/comprehensive-and-progressive-agreement-for-trans-pacific-partnership",
+      "Original TPP remained outside force. Separate CPTPP and the Australian commencement group."
+    ],
+    "CPT": [
+      "Japan Customs · CPTPP, answer 4052",
+      "https://www.customs.go.jp/english/c-answer_e/pdf/FAX4052e.pdf#page=1",
+      "Signing and original cohorts. Peru on 19 September 2021 agrees with the depositary. DFAT gives 29 September. Both fall outside all scored training windows. Japan joined in December 2018 per Japan Customs and DFAT."
+    ],
+    "PAC": [
+      "Australian Border Force · PACER Plus",
+      "https://www.abf.gov.au/importing-exporting-and-manufacturing/fta/free-trade-agreements/pacer-plus",
+      "Signature group, later signature of Vanuatu, and commencement by partner."
+    ],
+    "NAU": [
+      "New Zealand MFAT · PACER Plus",
+      "https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-in-force/pacer-plus/overview",
+      "Nauru signed without ratification."
+    ],
+    "SPA": [
+      "Australian Border Force · SPARTECA",
+      "https://www.abf.gov.au/importing-exporting-and-manufacturing/fta/other-preferential-arrangements/forum-islands-fiji",
+      "Non-reciprocal preference, party list and direction. No backfill of earlier bilateral cells."
+    ],
+    "R0": [
+      "New Zealand MFAT · RCEP",
+      "https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-in-force/regional-comprehensive-economic-partnership-rcep/rcep-overview?l=61",
+      "Signing roster, including Myanmar."
+    ],
+    "RJ": [
+      "Japan Customs · RCEP, answer 4055",
+      "https://www.customs.go.jp/english/c-answer_e/keizairenkei/4055_e.htm",
+      "Signing and entry dates from the Japanese perspective."
+    ],
+    "RM": [
+      "Japan Customs · RCEP guide",
+      "https://www.customs.go.jp/english/epa/rcep/rcep.html",
+      "Myanmar separately shown outside application for Japan."
+    ],
+    "RT": [
+      "Japan MOFA · RCEP chapter 20",
+      "https://www.mofa.go.jp/mofaj/gaiko/treaty/pdfs/B-R4-001_4.pdf#page=5",
+      "Article 20.6, separate ASEAN and other signatory thresholds."
+    ],
+    "RD": [
+      "Australian trade minister · RCEP deposits",
+      "https://www.trademinister.gov.au/minister/dan-tehan/media-release/australia-become-original-party-worlds-largest-free-trade-agreement",
+      "Six of ten ASEAN states and three of five other signatories. Threshold reached 2 November 2021."
+    ],
+    "RA": [
+      "ASEAN Secretariat · RCEP acceptance",
+      "https://asean.org/regional-comprehensive-economic-partnership-rcep-to-enter-into-force-on-1-january-2022/",
+      "Six and four actual deposits respectively at the trigger."
+    ],
+    "S0": [
+      "Enterprise Singapore · PASFTA",
+      "https://www.enterprisesg.gov.sg/grow-your-business/go-global/international-agreements/free-trade-agreements/find-an-fta/pacific-alliance-singapore-free-trade-agreement",
+      "Partner set, signing date and commencement with Chile and Peru."
+    ],
+    "ST": [
+      "Chile SUBREI · PASFTA chapter 25",
+      "https://www.subrei.gob.cl/docs/default-source/acuerdos/pasfta/25-pasfta-disposiciones-finales-es4a16e6ef-d9fd-4efb-b73a-ff76ee89e0c9.pdf#page=1",
+      "Article 25.3, full approval and the two-year fallback."
+    ],
+    "SD": [
+      "Singapore MTI · PASFTA implementation",
+      "https://www.mti.gov.sg/-/media/MTI/Newsroom/Press-Releases/2025/05/Entry-into-Force-of-PASFTA_v2.pdf#page=1",
+      "Singapore and Peru acted before the fallback. Chile ratified on 4 March 2025. The ratification day proxies for depositary receipt in the rule replay."
+    ],
+    "U0": [
+      "UK government · signing",
+      "https://www.gov.uk/government/news/uk-signs-treaty-to-join-vast-indo-pacific-trade-group-as-new-data-shows-major-economic-benefits",
+      "UK accession signed on 16 July 2023."
+    ],
+    "UX": [
+      "UK government · commencement schedule",
+      "https://www.gov.uk/government/collections/the-uk-and-the-comprehensive-and-progressive-agreement-for-trans-pacific-partnershipcptpp",
+      "UK-facing partner dates, including Mexico in June and Canada in September 2026."
+    ],
+    "UT": [
+      "UK accession protocol · Article 21",
+      "https://www.gov.uk/government/publications/accession-protocol-of-the-uk-to-the-cptpp/accession-protocol-of-the-united-kingdom-of-great-britain-and-northern-ireland-to-the-comprehensive-and-progressive-agreement-for-trans-pacific-partne",
+      "All parties or UK and six parties under the 15-month fallback, then a 60-day delay."
+    ],
+    "UD": [
+      "New Zealand MFAT · CPTPP depositary",
+      "https://www.mfat.govt.nz/en/about-us/who-we-are/treaties/comprehensive-and-progressive-agreement-for-tpp",
+      "UK instrument, sixth partner Peru, and late Canadian notification. Conflicting Australian and Brunei dates are tested separately."
+    ],
+    "UK6": [
+      "UK government · sixth approval",
+      "https://www.gov.uk/government/news/uk-to-join-cptpp-by-15-december",
+      "Peru was the sixth notification. The UK had already completed ratification."
+    ],
+    "U8": [
+      "UK parliamentary record · accession",
+      "https://committees.parliament.uk/publications/46178/documents/231031/default/#page=1",
+      "Eight initial partners and Australian ratification on 25 October 2024."
+    ],
+    "CA": [
+      "Global Affairs Canada · accession",
+      "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cptpp-ptpgp/agreement-entente.aspx?lang=eng",
+      "Canadian ratification on 3 July 2026 and entry on 1 September 2026."
+    ],
+    "TC": [
+      "UK government · trade with Canada",
+      "https://www.gov.uk/guidance/summary-of-the-uk-canada-trade-continuity-agreement",
+      "Continuity agreement from April 2021."
+    ],
+    "TM": [
+      "UK government · trade with Mexico",
+      "https://www.gov.uk/guidance/summary-of-the-uk-mexico-trade-continuity-agreement",
+      "Continuity agreement in 2021."
+    ],
+    "D1": [
+      "Singapore ministry · DEFA factsheet, ¶5",
+      "https://isomer-user-content.by.gov.sg/1004/1cbdec3b-bfd2-4b97-9e7a-c52ca527947b/METI%20Press%20Release%20on%20the%2028th%20ASEAN%20Economic%20Community%20Council%20Meeting_14%20November%202026.pdf#page=4",
+      "Published 14 November 2026. Timing is a scheduled rule, pending confirmation in the final text and official commencement record."
+    ],
+    "D2": [
+      "Timor-Leste · DEFA signing",
+      "https://www.mcae.gov.tl/en/informasaun/asean-member-states-officially-sign-asean-digital-economy-framework-agreement/",
+      "Signature on 14 November 2026."
+    ],
+    "HN": [
+      "CPTPP Commission · Hanoi, ¶8 and ¶11",
+      "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cptpp-ptpgp/2026-11-26-cptpp-ptpgp.aspx?lang=eng",
+      "Costa Rica did not sign at the meeting. Three new working groups opened on 27 November 2026."
+    ]
+  },
+  "forward": {
+    "DEFA": {
+      "signature": "2026-11-14",
+      "days": 180,
+      "refs": [
+        "D1",
+        "D2"
+      ]
+    },
+    "workingGroups": {
+      "opened": "2026-11-27",
+      "cohort": [
+        "PH",
+        "ID",
+        "AE"
+      ],
+      "horizon": 24,
+      "refs": [
+        "HN"
+      ]
+    }
+  }
+}

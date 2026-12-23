@@ -1,0 +1,10 @@
+'use strict';
+const fs=require('node:fs');
+const {join,resolve}=require('node:path');
+const {report}=require('./model.cjs');
+const body=JSON.stringify(report()).replaceAll('<','\\u003c');
+const view=fs.readFileSync(join(__dirname,'viewer.html.in'),'utf8');
+if(view.split('@@EVIDENCE@@').length!==2) throw Error('Expected one data slot');
+const target=resolve(process.argv[2]||'Instreg_Validation.html');
+fs.writeFileSync(target,view.replace('@@EVIDENCE@@',()=>body),{encoding:'utf8',flag:'wx'});
+console.log(target);

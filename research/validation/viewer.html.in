@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>From signature to application · Institutional regionalism</title>
+<style>
+:root{--ink:#172e3b;--blue:#255472;--green:#00695c;--pale:#dff0e9;--orange:#ad492d;--rule:#d8dedb;--dim:#51646c;--paper:#f7f6f1}*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;font-variant-numeric:tabular-nums}a{color:var(--blue);text-underline-offset:3px}main,nav{max-width:1180px;width:92%;margin:auto}
+nav,nav div,.row,.heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+header{background:var(--ink);color:#fff}nav{padding:16px 0;font-size:13px}nav a{color:white;text-decoration:none;padding:3px}nav a:hover{text-decoration:underline}
+h1,h2,h3,p{margin:0}h1,h2{font:normal clamp(38px,4.7vw,65px)/1.12 Georgia,serif;letter-spacing:-.03em}h2{font-size:clamp(29px,3vw,39px)}h3{font-size:19px;line-height:1.28;margin-bottom:8px}p+p{margin-top:11px}
+.hero{padding:40px 0 25px}.hero p{max-width:810px;color:var(--dim);margin-top:12px;font-size:18px}.kicker,nav b,.eyebrow{font-size:11px;font-weight:750;letter-spacing:.14em;text-transform:uppercase}.kicker{color:var(--green);margin-bottom:10px}
+section{padding:34px 0;border-top:1px solid #aebcbf}.heading{margin-bottom:18px}.switch{display:flex;gap:4px;padding:4px;background:#e6e9e6;border-radius:6px;max-width:100%}
+button,select{font:inherit;font-size:14px;color:inherit;background:white;border:1px solid #9aacae;border-radius:5px;padding:8px 13px;cursor:pointer;max-width:100%}button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #d48740;outline-offset:3px}
+.switch button{border:0;background:transparent;font-weight:650}.switch button[aria-pressed=true]{background:var(--ink);color:white}.panel{background:#fff;border:1px solid var(--rule);border-radius:8px;padding:21px;min-width:0} .two{display:grid;grid-template-columns:1.14fr 1fr;gap:16px}.small,small{font-size:13px;line-height:1.55;color:var(--dim)}.sub{font-size:15px;color:var(--dim);max-width:940px}
+.value{font-size:31px;letter-spacing:-.025em;font-weight:620}.stats{display:grid;grid-template-columns:repeat(3,1fr);margin:18px 0 10px;gap:14px}.stats>div{border-left:3px solid var(--rule);padding-left:12px}.stats>div:first-child{border-color:var(--blue)}.stats>div:nth-child(2){border-color:var(--orange)}
+.track{height:11px;background:#edf0ee;border-radius:2px;overflow:hidden}.track span{height:100%;display:block;background:var(--green)}.bar{margin:13px 0 2px}.bar .row{font-weight:600;font-size:14px;margin-bottom:6px}.marks{display:flex;justify-content:space-between;font-size:11px;color:var(--dim);margin:6px 0 10px}
+.alert{padding:14px 18px;background:#e6efed;border-left:3px solid var(--green);font-size:14px;margin-top:16px}.above{margin-top:18px}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:11px 10px;text-align:right;white-space:nowrap;border-bottom:1px solid #e4e9e6}th{font-size:12px;font-weight:700;color:var(--dim);background:#f1f3f1}td:first-child,th:first-child{text-align:left}td:first-child{font-weight:600}tbody tr:last-child td{border-bottom:0}td.wrap{white-space:normal;text-align:left;min-width:205px}
+details{border-block-start:1px solid var(--rule);padding:13px 0}summary{cursor:pointer;font-weight:620;font-size:15px}details[open] summary{margin-bottom:12px}.good{color:var(--green)}.warm{color:var(--orange)}.muted{color:var(--dim)}.yes,.no{font-size:12px;padding:3px 8px;border-radius:4px;display:inline-block}.yes{color:#075749;background:var(--pale)}.no{color:#923e20;background:#faede6}.pill{border:1px solid #cad6d1;color:var(--green);font-weight:650;padding:2px 6px;display:inline-block;font-size:12px;text-decoration:none;border-radius:4px;margin-right:5px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:19px}.cards article{display:flex;flex-direction:column;justify-content:space-between;gap:13px}.big{font:34px Georgia,serif;color:var(--green);margin:4px 0 12px}.dark{background:var(--ink);color:white;padding:25px;border-radius:7px}.dark .big{color:#a7e8d7;font-size:43px}.dark p{color:#e1e9ed;font-size:15px}.dark .pill{color:#bceee1}
+#sources li{padding:9px 0;list-style:none;border-top:1px solid var(--rule);scroll-margin-top:25px}#sources li:target{background:#fff4cc}#sources{margin:0;padding:0;overflow-wrap:anywhere}footer{padding:18px 0 35px;border-top:1px solid var(--rule)}.led{font-weight:550;color:var(--green)}code{font:13px Consolas,monospace}.small a{color:var(--green)}.sep{margin:14px 0}.guard{margin-top:14px;font-size:14px;color:var(--dim)}.download{padding:7px 10px;font-size:13px}
+@media(max-width:860px){.two,.cards{grid-template-columns:1fr}.hero{padding:29px 0 24px}.panel{padding:15px}.heading{align-items:flex-start}nav div{gap:7px}.stats{gap:8px}.stats>div{padding-left:7px}.value{font-size:25px}}
+@media(max-width:480px){body{font-size:15px}.hero p{font-size:16px}.stats{grid-template-columns:1fr 1fr}.stats>div:last-child{grid-column:span 2}.switch{width:100%;justify-content:space-between}.switch button{padding:8px 9px}section{padding:24px 0}.panel{padding:13px}#partner{width:100%}td,th{padding:9px 8px}}
+@media print{body{background:white;font-size:11pt}nav,.switch,.download{display:none}.panel,article{break-inside:avoid}.two,.cards{display:block}.panel{margin:10px 0}.scroll{overflow:visible}table,th{font-size:9pt}.dark{background:white;color:var(--ink)}.dark p,.dark .big{color:var(--ink)}details{break-inside:avoid}a{text-decoration:none}h1{font-size:32pt}}
+</style></head>
+<body><header><nav><b>Institutional regionalism &nbsp; / &nbsp; Research 0.1</b><div><a href="#test">Backtest</a><a href="#rights">Consent</a><a href="#inspect">Partners</a><a href="#ahead">Next tests</a><a href="#refs">Sources</a></div></nav></header>
+<main><div class="hero"><div class="kicker">Historical inputs through 30 June 2020 &nbsp; · &nbsp; Review of 23 December 2026</div>
+<h1>From signature to application</h1>
+<p>Which partners came under a signed agreement by the deadline? Three later agreements test two ways of estimating that probability. A separate check asks whether the original trade ranking put earlier partners first.</p></div>
+<section id="test"><div class="heading"><h2>01 &nbsp; The backtest</h2><div class="switch" role="group" aria-label="Months from signature" id="horizon"></div></div>
+<div aria-live="polite" id="results"></div>
+<div class="guard">Retrospective test with known outcomes. Whole agreements remain together. No claim of independent evidence from every partner or of a blind forecast made in 2020.</div>
+<details class="above"><summary>How the probabilities and rankings are measured</summary>
+<p class="sub">A trial records application of a specific instrument for a focal economy and partner within a fixed number of calendar months after both have signed. Only fully observed instruments enter. The baseline averages earlier on-time fractions, giving each instrument equal weight. The candidate multiplies the share of earlier instruments with any timely application by the partner’s on-time fraction in those active instruments. The baseline substitutes when partner history is missing.</p>
+<div id="training" class="above"></div>
+<p class="sub above">The Brier score averages squared probability errors first over partners, then over instruments. Zero is perfect. Always assigning 50% gives 0.25. An AUC compares a timely partner with a later one within the same agreement. A correct order scores one, a tie scores half. No comparison exists if every outcome is the same. Historical points have no probability interpretation.</p></details>
+<details><summary>What changes with the sample or source? &nbsp;·&nbsp; Fixed 24-month check</summary><div id="stress"></div></details>
+</section>
+<section id="rights"><div class="kicker">Rules of consent</div><h2>02 &nbsp; Who could prevent entry?</h2>
+<p class="sub above">After political decisions are observed, a treaty clause can determine the opening date. Each calculation below follows the clause used in the actual case. The blocking counts assume that every other eligible signatory approves. The delay counts hold actual approvals fixed and remove only enough to miss the observed date.</p>
+<div id="clocks" class="cards"></div>
+<div class="two above"><div class="dark" id="delay"></div>
+<article class="panel"><h3>Two agreements can serve the same market</h3><p class="sub">Canada and Mexico fell outside the UK's first 24 months under CPTPP. Both markets already had UK continuity agreements in 2021. An additional legal route may matter for rules of origin or costs. The number of independent options depends on the specific product and the permission at risk.</p><p class="sub">To test political value, identify an action a partner might refuse, then check whether the same objective remains feasible by the deadline.</p><div class="above" id="tradeRefs"></div></article></div>
+</section>
+<section id="inspect"><div class="heading"><h2>03 &nbsp; Inspect the partner records</h2><select aria-label="Agreement" id="partner"></select></div><div class="panel" id="ledger"></div>
+<details class="above"><summary>Australia and the 13 Pacific economies · two instruments, different rights</summary><div id="pacific"></div></details>
+</section>
+<section id="ahead"><h2>04 &nbsp; Two checks still open</h2><div class="two above" id="future"></div></section>
+<section id="refs"><div class="heading"><h2>05 &nbsp; Evidence register</h2><button class="download" id="save">Export all partner records · CSV</button></div>
+<p class="sub">All calculations use the embedded data. Links open the original publications. Later registers reconstruct the dates of earlier events. Archived snapshots of every publication at the 2020 cutoff were unavailable.</p>
+<div class="above" id="original"></div><ul id="sources"></ul></section>
+<footer class="small">Experimental research · 7 instruments in the comparison · 71 partner records · No network connection needed for calculations</footer></main>
+<script type="application/json" id="payload">@@EVIDENCE@@</script>
+<script>
+'use strict';
+const z=JSON.parse(document.getElementById('payload').textContent),d=z.data;
+const el=id=>document.getElementById(id);
+const fmt=x=>x==null?'—':x.toFixed(3);
+const pct=x=>(100*x).toFixed(1)+'%';
+const date=s=>s?new Date(s+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}):'—';
+const ep=id=>d.episodes.find(e=>e.id===id);
+const names=new Intl.DisplayNames(['en'],{type:'region'});
+const name=id=>id==='KR'?'South Korea':names.of(id);
+const a=(id,txt)=>'<a class="pill" href="#ref-'+id+'">'+(txt||id)+'</a>';
+const refs=keys=>keys.map(k=>a(k)).join(' ');
+function table(columns,rows){
+ return '<div class="scroll"><table><thead><tr>'+columns.map(k=>'<th scope="col">'+k+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map((v,i)=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+}
+let run=z.runs.find(x=>x.h===24);
+function select(h) {
+ run=z.runs.find(x=>x.h===h);
+ for(const b of el('horizon').children)b.setAttribute('aria-pressed',String(+b.value===h));
+ const v=run;
+ const bars=v.tests.map(t=>`<div class="bar"><div class="row"><span>${ep(t.id).alias} · ${name(t.anchor)}</span><span>${t.hits} / ${t.rows.length}</span></div><div class="track"><span style="width:${pct(t.hits/t.rows.length)}"></span></div></div>`).join('');
+ const rows=v.tests.map(t=>[ep(t.id).alias,fmt(t.baseLoss),fmt(t.candidateLoss),fmt(t.oldRank.auc),fmt(t.newRank.auc),t.oldRank.pairs]);
+ const gap=v.candidate-v.baseline;
+ el('results').innerHTML=`<div class="two"><article class="panel"><h3>Application within ${h} months</h3><p class="small">Effective partner relationships for each focal economy</p>${bars}<div class="marks"><span>0%</span><span>50%</span><span>100%</span></div></article>
+ <article class="panel"><h3>Does partner history improve the estimate?</h3><p class="small">Brier score · lower is better · equal weight per agreement</p>
+ <div class="stats"><div><div class="small">Baseline</div><div class="value">${v.baseline.toFixed(4)}</div></div><div><div class="small">Partner history</div><div class="value warm">${v.candidate.toFixed(4)}</div></div><div><div class="small">Difference</div><div class="value">${gap>0?'+':''}${gap.toFixed(4)}</div></div></div>
+ <p class="sub">${Math.abs(gap)<1e-10?'The models tie.':gap>0?'The simpler baseline does better.':'The partner model does better.'} The baseline uses ${v.training.length} earlier instruments with complete follow-up. Each partner receives ${pct(v.tests[0].baseRate)}.</p></article></div>
+ <div class="panel above"><h3>Accuracy by agreement</h3><p class="small">The first two columns test probabilities. The AUC columns test ordering. Higher AUC is better.</p><div class="sep">${table(['Instrument','Baseline loss','History loss','2019 trade AUC','History AUC','Trade pairs'],rows)}</div><p class="small">${h===12?'No partner reached the deadline in these three agreements. Nothing can be ranked.':h===36?'At 36 months, only AANZFTA and the original TPP were mature by June 2020.':'The 2019 ranking separates early and late partners in RCEP and UK accession. No Pacific Alliance partner qualified by this deadline.'} A dash means no valid contrast. Pairs can share partners.</p></div>`;
+ el('training').innerHTML=table(['Earlier Australian instrument','Timely','Partners','Fraction'],v.training.map(t=>[ep(t.id).alias,t.rows.filter(r=>r.y).length,t.rows.length,pct(t.rate)]));
+ ledger();
+}
+function ledger(){
+ const e=ep(el('partner').value),v=run.tests.find(t=>t.id===e.id);
+ const rows=(v?v.rows:z.all.find(x=>x.id===e.id).rows).map(r=>{
+  const result=r.y?'<span class="yes">By deadline</span>':'<span class="no">Later or absent</span>';
+  const trail=v?[date(r.deadline),result,r.affinity==null?'—':r.affinity.toFixed(2),pct(r.candidate)+(r.history?'':' *')]:[];
+  return [name(r.id),date(r.signed),r.applied?date(r.applied):'None by '+date(r.absentThrough),...trail];
+ });
+ const head=['Partner','Both signed','First application'].concat(v?['Deadline','Observed','2019 coefficient','History estimate']:[]);
+ el('ledger').innerHTML=`<div class="row"><h3>${name(e.anchor)} · ${e.alias}</h3><span>${refs(e.refs)}</span></div><p class="small">${e.note||'Dates refer to the original instrument.'}</p><div class="sep">${table(head,rows)}</div><div class="small">${v?'* No eligible partner history. The historical baseline is used. A missing 2019 coefficient stays blank.':'Full event record. Events beyond 30 June 2020 never change the fitted values.'}</div>`;
+}
+el('partner').innerHTML=[...d.episodes.slice(4),...d.episodes.slice(0,4)].map(e=>'<option value="'+e.id+'">'+e.alias+'</option>').join('');
+el('partner').onchange=ledger;
+for(const x of z.runs){const b=document.createElement('button');b.value=x.h;b.textContent=x.h+' mo';b.onclick=()=>select(x.h);el('horizon').append(b)}
+select(24);
+const m=z.runs[2];
+el('stress').innerHTML=table(['24-month specification','Baseline','Partner history'],[
+ ['Primary · equal instruments',m.baseline,m.candidate],
+ ['Equal partner records',m.microBase,m.microCandidate],
+ ['Exclude training in the test treaty family',z.family.baseline,z.family.candidate],
+ ['Substitute two depositary dates',z.alt.baseline,z.alt.candidate],
+ ...z.omission.map(t=>['Remove '+ep(t.id).alias,t.base,t.candidate])].map(([label,b,c])=>[label,b.toFixed(4),c.toFixed(4)]))+
+ '<div class="alert">Removing the original TPP and CPTPP when testing UK accession reverses the model comparison. Both estimates depend on very few instruments. Neither is ready for use as a calibrated forecast.</div><p class="small above">The New Zealand register reports later UK dates for Australia and Brunei than the UK schedule. The alternative coding reduces UK successes to 8 of 11 and the trade AUC to '+fmt(z.alt.tests[2].oldRank.auc)+'. The main series follows UK records and parliamentary evidence. '+refs(['UD','UX','U8'])+'</p>';
+el('clocks').innerHTML=z.rules.map(x=>{
+ const r=d.milestones[x.id];
+ const note={RCEP:'Six out of ten ASEAN states and three out of five other signatories sufficed. Five ASEAN refusals or three from the second group would have blocked the threshold.',PAS:'After two years, Singapore and any two of four partners sufficed. Three partner refusals would have blocked entry. Chile’s ratification day proxies for receipt of the notice.',UK:'The UK and six of eleven parties satisfied the fallback before month 15. The clock started at that limit. Six existing parties acting together could still block the threshold.'}[x.id];
+ return `<article class="panel"><div><div class="kicker">Article ${r.article}</div><h3>${ep(x.id).alias}</h3><div class="big">${date(x.start)}</div><p class="small">${date(x.ready)} + 60 days · ${x.errorDays===0?'matches record':'review discrepancy'}</p><p class="sub above">${note}</p><p class="small led">Minimum approvals withheld to delay entry</p><p class="small">${x.pools.map(p=>p.label+' · '+p.delay+' of '+p.approvals.split(' ').length).join('<br>')}</p></div><div>${refs(r.refs)}</div></article>`;
+}).join('');
+el('delay').innerHTML=`<h3>UK accession under a unanimity rule</h3><div class="big">${z.rules[2].gap} days earlier</div><p>Keeping the recorded notification dates fixed, waiting for Canada would move first application from 15 December 2024 to 1 September 2026. A different rule might have changed those decisions. This is a calculation of the formal timing difference.</p><p>Canada retained control over commencement of the UK–Canada relationship. The other willing parties could proceed earlier.</p>`;
+el('tradeRefs').innerHTML=refs(['TC','TM','UX']);
+el('pacific').innerHTML='<p class="sub">The current SPARTECA roster includes 12 of these economies under a one-way arrangement. Nine signed PACER Plus, and eight have documented application with Australia. The two sets overlap.</p><div class="sep">'+table(['Economy','SPARTECA listed','PACER Plus signed','PACER Plus in force'],z.islands.map(r=>[name(r.id),r.listed?'Yes':'Unlisted',date(r.signed),r.applied?date(r.applied):r.signed?'Pending':'—']))+'</div>'+refs(d.islands.refs);
+el('future').innerHTML=`<article class="panel"><h3>ASEAN digital agreement</h3><div class="big">${date(z.forward.scheduled)}</div><p class="sub">The ministerial factsheet gives a 180-day delay after signature on 14 November 2026. Check this scheduled date against the final text and the official commencement notice. No outcome is scored yet.</p><div class="above">${refs(['D1','D2'])}</div></article>
+<article class="panel"><h3>CPTPP working groups</h3><div class="big">${date(z.forward.windowEnd)}</div><p class="sub">Track protocol signatures over 24 months from 27 November 2026. The 2019 ranking puts the Philippines just ahead of Indonesia. The United Arab Emirates lacks a score and remains in the cohort. This separate stage does not enter the application model.</p><div class="above">${refs(['HN'])}</div></article>`;
+el('original').innerHTML='<p class="small">Historical input · <a target="_blank" rel="noopener" href="https://github.com/citoex/instreg-ui/blob/'+d.revision+'/src/data/Affinity.csv">Affinity.csv at '+d.revision.slice(0,8)+'</a> · 35 ranked entries</p>';
+el('sources').innerHTML=Object.entries(d.sources).map(([k,[title,url,note]])=>`<li id="ref-${k}"><span class="pill">${k}</span><a target="_blank" rel="noopener" href="${url}">${title}</a><div class="small">${note}</div></li>`).join('');
+el('save').onclick=()=>{
+ const lines=[['instrument','focal','partner','both_signed','application','no_event_through','role','horizon_months','deadline','outcome','legacy_affinity','baseline','partner_history','sources']];
+ for(const cohort of z.all)for(const r of cohort.rows){
+  const e=ep(cohort.id), t=run.tests.find(t=>t.id===e.id)?.rows.find(x=>x.id===r.id);
+  lines.push([e.id,e.anchor,r.id,r.signed,r.applied,r.absentThrough,t?'test':run.training.some(x=>x.id===e.id)?'training':'immature',run.h,t?.deadline,t?.y??run.training.find(x=>x.id===e.id)?.rows.find(x=>x.id===r.id)?.y,t?.affinity,t?.baseline,t?.candidate,e.refs.join('|')]);
+ }
+ const url=URL.createObjectURL(new Blob([lines.map(line=>line.join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}));
+ const link=document.createElement('a');link.download='Instreg_'+run.h+'m.csv';link.href=url;link.click();setTimeout(()=>URL.revokeObjectURL(url),2000);
+};
+</script></body></html>
