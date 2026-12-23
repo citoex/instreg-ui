@@ -1,0 +1,4735 @@
+{
+ "adb": [
+  {
+   "l": 374,
+   "name": "ASEAN Free Trade Area",
+   "state": "A",
+   "yr": "1993",
+   "pair": "AS",
+   "url": "https://aric.adb.org/fta.php?id=1&ssid=3",
+   "detail": "https://aric.adb.org/fta/asean-free-trade-area",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "1993-01-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "1992-01-28"
+    ]
+   ]
+  },
+  {
+   "l": 376,
+   "name": "ASEAN-Australia and New Zealand Free Trade Agreement",
+   "state": "A",
+   "yr": "2010",
+   "pair": "AS+AU+NZ",
+   "url": "https://aric.adb.org/fta.php?id=80&ssid=3",
+   "detail": "https://aric.adb.org/fta/asean-australia-and-new-zealand-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2010-01-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2009-02-27"
+    ],
+    [
+     "Negotiations launched",
+     "2005-02-21"
+    ]
+   ]
+  },
+  {
+   "l": 377,
+   "name": "ASEAN-Canada FTA",
+   "state": "N",
+   "yr": "2021",
+   "pair": "ASCA",
+   "url": "https://aric.adb.org/fta.php?id=353&ssid=3",
+   "detail": "https://aric.adb.org/fta/asean-canada-fta",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2021-11-17"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2017-05-0"
+    ]
+   ]
+  },
+  {
+   "l": 379,
+   "name": "ASEAN-EU Free Trade Agreement",
+   "state": "P",
+   "yr": "2007",
+   "pair": "ASEU",
+   "url": "https://aric.adb.org/fta.php?id=129&ssid=3",
+   "detail": "https://aric.adb.org/fta/asean-eu-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2007-07-0"
+    ]
+   ]
+  },
+  {
+   "l": 381,
+   "name": "ASEAN-Eurasian Economic Union Free Trade Agreement",
+   "state": "P",
+   "yr": "2016",
+   "pair": "ASEA",
+   "url": "https://aric.adb.org/fta.php?id=346&ssid=3",
+   "detail": "https://aric.adb.org/fta/asean-eurasian-economic-union-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2016-0-0"
+    ]
+   ]
+  },
+  {
+   "l": 385,
+   "name": "ASEAN-Hong Kong, China Free Trade Agreement",
+   "state": "A",
+   "yr": "2019",
+   "pair": "ASHK",
+   "url": "https://aric.adb.org/fta.php?id=293&ssid=3",
+   "detail": "https://aric.adb.org/fta/asean-hongkong-china-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2019-06-11"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2017-11-12"
+    ],
+    [
+     "Negotiations launched",
+     "2014-07-11"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2014-04-02"
+    ]
+   ]
+  },
+  {
+   "l": 386,
+   "name": "ASEAN-India Comprehensive Economic Cooperation Agreement",
+   "state": "A",
+   "yr": "2010",
+   "pair": "ASIN",
+   "url": "https://aric.adb.org/fta.php?id=3&ssid=3",
+   "detail": "https://aric.adb.org/fta/asean-india-comprehensive-economic-cooperation-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2010-01-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2009-08-13"
+    ],
+    [
+     "(FA) signed",
+     "2004-03-07"
+    ]
+   ]
+  },
+  {
+   "l": 388,
+   "name": "ASEAN-Japan Comprehensive Economic Partnership",
+   "state": "A",
+   "yr": "2008",
+   "pair": "ASJP",
+   "url": "https://aric.adb.org/fta.php?id=63&ssid=3",
+   "detail": "https://aric.adb.org/fta/asean-japan-comprehensive-economic-partnership",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2008-12-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2008-04-14"
+    ],
+    [
+     "(FA) signed",
+     "2005-04-14"
+    ]
+   ]
+  },
+  {
+   "l": 390,
+   "name": "ASEAN-Pakistan Free Trade Agreement",
+   "state": "P",
+   "yr": "2009",
+   "pair": "ASPK",
+   "url": "https://aric.adb.org/fta.php?id=283&ssid=3",
+   "detail": "https://aric.adb.org/fta/asean-pakistan-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2009-08-13"
+    ]
+   ]
+  },
+  {
+   "l": 392,
+   "name": "ASEAN-People's Republic of China Comprehensive Economic Cooperation Agreement",
+   "state": "A",
+   "yr": "2005",
+   "pair": "ASCN",
+   "url": "https://aric.adb.org/fta.php?id=11&ssid=3",
+   "detail": "https://aric.adb.org/fta/asean-peoples-republic-of-china-comprehensive-economic-cooperation-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2005-07-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2004-11-29"
+    ],
+    [
+     "(FA) signed",
+     "2002-11-04"
+    ]
+   ]
+  },
+  {
+   "l": 394,
+   "name": "ASEAN-Republic of Korea Comprehensive Economic Cooperation Agreement",
+   "state": "A",
+   "yr": "2007",
+   "pair": "ASKR",
+   "url": "https://aric.adb.org/fta.php?id=58&ssid=3",
+   "detail": "https://aric.adb.org/fta/asean-korea-comprehensive-economic-cooperation-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2007-06-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2006-08-24"
+    ],
+    [
+     "(FA) signed",
+     "2004-11-30"
+    ]
+   ]
+  },
+  {
+   "l": 395,
+   "name": "Asia-Pacific Trade Agreement",
+   "state": "A",
+   "yr": "1976",
+   "pair": "APTA",
+   "url": "https://aric.adb.org/fta.php?id=13&ssid=3",
+   "detail": "https://aric.adb.org/fta/asia-pacific-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "1976-06-17"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "1975-07-31"
+    ]
+   ]
+  },
+  {
+   "l": 397,
+   "name": "Australia-Chile Free Trade Agreement",
+   "state": "A",
+   "yr": "2009",
+   "pair": "AUCL",
+   "url": "https://aric.adb.org/fta.php?id=195&ssid=3",
+   "detail": null,
+   "milestones": []
+  },
+  {
+   "l": 401,
+   "name": "Australia-EU Free Trade Agreement",
+   "state": "N",
+   "yr": "2018",
+   "pair": "AUEU",
+   "url": "https://aric.adb.org/fta.php?id=330&ssid=3",
+   "detail": "https://aric.adb.org/fta/australia-eu-free-trade-agreement",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2018-06-18"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2015-11-15"
+    ]
+   ]
+  },
+  {
+   "l": 404,
+   "name": "Australia-Hong Kong[, China] Free Trade Agreement",
+   "state": "A",
+   "yr": "2020",
+   "pair": "AUHK",
+   "url": "https://aric.adb.org/fta.php?id=350&ssid=3",
+   "detail": null,
+   "milestones": []
+  },
+  {
+   "l": 406,
+   "name": "Australia-India Comprehensive Economic Cooperation Agreement",
+   "state": "N",
+   "yr": "2011",
+   "pair": "AUIN",
+   "url": "https://aric.adb.org/fta.php?id=137&ssid=3",
+   "detail": null,
+   "milestones": []
+  },
+  {
+   "l": 408,
+   "name": "Australia-Indonesia Comprehensive Economic Partnership Agreement",
+   "state": "A",
+   "yr": "2020",
+   "pair": "AUID",
+   "url": "https://aric.adb.org/fta.php?id=217&ssid=3",
+   "detail": "https://aric.adb.org/fta/indonesia-australia-comprehensive-economic-partnership-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2020-07-05"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2019-03-04"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2019-03-04"
+    ],
+    [
+     "Negotiations launched",
+     "2012-09-26"
+    ],
+    [
+     "Negotiations launched",
+     "2012-09-26"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2007-08-0"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2007-08-0"
+    ]
+   ]
+  },
+  {
+   "l": 410,
+   "name": "Australia-Japan Economic Partnership Agreement",
+   "state": "A",
+   "yr": "2015",
+   "pair": "AUJP",
+   "url": "https://aric.adb.org/fta.php?id=130&ssid=3",
+   "detail": "https://aric.adb.org/fta/japan-australia-economic-partnership-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2015-01-15"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2014-07-08"
+    ],
+    [
+     "Negotiations launched",
+     "2007-04-23"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2005-04-20"
+    ]
+   ]
+  },
+  {
+   "l": 412,
+   "name": "Australia-Malaysia Free Trade Agreement",
+   "state": "A",
+   "yr": "2013",
+   "pair": "AUMY",
+   "url": "https://aric.adb.org/fta.php?id=122&ssid=3",
+   "detail": "https://aric.adb.org/fta/malaysia-australia-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2013-01-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2012-05-22"
+    ],
+    [
+     "Negotiations launched",
+     "2005-05-19"
+    ]
+   ]
+  },
+  {
+   "l": 413,
+   "name": "Australia-Mexico Free Trade Agreement",
+   "state": "P",
+   "yr": "2006",
+   "pair": "AUMX",
+   "url": "https://aric.adb.org/fta.php?id=131&ssid=3",
+   "detail": "https://aric.adb.org/fta/australia-mexico-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2006-01-01"
+    ]
+   ]
+  },
+  {
+   "l": 415,
+   "name": "Australia-New Zealand Closer Economic Relations Trade Agreement",
+   "state": "A",
+   "yr": "1983",
+   "pair": "AUNZ",
+   "url": "https://aric.adb.org/fta.php?id=14&ssid=3",
+   "detail": "https://aric.adb.org/fta/australia-new-zealand-closer-economic-relations-trade-agreement",
+   "milestones": [
+    [
+     "Signed but not yet In Effect",
+     "1983-03-28"
+    ],
+    [
+     "Signed and In Effect",
+     "1983-01-01"
+    ]
+   ]
+  },
+  {
+   "l": 417,
+   "name": "Australia-Papua New Guinea Free Trade Agreement",
+   "state": "A",
+   "yr": "1991",
+   "pair": "AUPG",
+   "url": "https://aric.adb.org/fta.php?id=102&ssid=3",
+   "detail": "https://aric.adb.org/fta/papua-new-guinea-australia-trade-and-commercial-region",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "1991-09-20"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "1991-02-21"
+    ]
+   ]
+  },
+  {
+   "l": 419,
+   "name": "Australia-People's Republic of China Free Trade Agreement",
+   "state": "A",
+   "yr": "2015",
+   "pair": "AUCN",
+   "url": "https://aric.adb.org/fta.php?id=76&ssid=3",
+   "detail": "https://aric.adb.org/fta/peoples-republic-of-china-australia-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2015-12-20"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2015-06-17"
+    ],
+    [
+     "Negotiations launched",
+     "2014-06-24"
+    ],
+    [
+     "(FA) signed",
+     "2005-05-23"
+    ]
+   ]
+  },
+  {
+   "l": 421,
+   "name": "Australia-Peru Free Trade Agreement",
+   "state": "A",
+   "yr": "2020",
+   "pair": "AUPE",
+   "url": "https://aric.adb.org/fta.php?id=363&ssid=3",
+   "detail": "https://aric.adb.org/fta/australia-peru-fta",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2020-02-11"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2018-02-12"
+    ],
+    [
+     "Negotiations launched",
+     "2017-0-0"
+    ]
+   ]
+  },
+  {
+   "l": 422,
+   "name": "Australia-Philippines Free Trade Agreement",
+   "state": "P",
+   "yr": "2014",
+   "pair": "AUPH",
+   "url": "https://aric.adb.org/fta.php?id=304&ssid=3",
+   "detail": "https://aric.adb.org/fta/philippines-australia_fta",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2014-02-01"
+    ]
+   ]
+  },
+  {
+   "l": 424,
+   "name": "Australia-Republic of Korea Free Trade Agreement",
+   "state": "A",
+   "yr": "2014",
+   "pair": "AUKR",
+   "url": "https://aric.adb.org/fta.php?id=197&ssid=3",
+   "detail": "https://aric.adb.org/fta/australia-korea-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2014-12-12"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2014-04-08"
+    ],
+    [
+     "Negotiations launched",
+     "2008-10-01"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2006-12-06"
+    ]
+   ]
+  },
+  {
+   "l": 426,
+   "name": "Australia-Singapore Free Trade Agreement",
+   "state": "A",
+   "yr": "2003",
+   "pair": "AUSG",
+   "url": "https://aric.adb.org/fta.php?id=39&ssid=3",
+   "detail": "https://aric.adb.org/fta/singapore-australia-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2003-07-28"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2003-02-17"
+    ],
+    [
+     "Negotiations launched",
+     "2000-11-15"
+    ]
+   ]
+  },
+  {
+   "l": 428,
+   "name": "Australia-Singapore Green Economy Agreement",
+   "state": "A",
+   "yr": "2022",
+   "pair": "AUSG",
+   "url": "https://aric.adb.org/fta.php?id=427&ssid=3",
+   "detail": "https://aric.adb.org/fta/australia-singapore-green-economy",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2022-10-18"
+    ]
+   ]
+  },
+  {
+   "l": 430,
+   "name": "Australia-Thailand Free Trade Agreement",
+   "state": "A",
+   "yr": "2005",
+   "pair": "AUTH",
+   "url": "https://aric.adb.org/fta.php?id=44&ssid=3",
+   "detail": "https://aric.adb.org/fta/thailand-australia-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2005-01-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2004-07-05"
+    ]
+   ]
+  },
+  {
+   "l": 437,
+   "name": "Australia-United States Free Trade Agreement",
+   "state": "A",
+   "yr": "2005",
+   "pair": "AUUS",
+   "url": "https://aric.adb.org/fta.php?id=48&ssid=3",
+   "detail": "https://aric.adb.org/fta/united-states-australia-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2005-01-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2004-05-18"
+    ],
+    [
+     "Negotiations launched",
+     "2003-03-17"
+    ]
+   ]
+  },
+  {
+   "l": 438,
+   "name": "Australia, New Zealand, Singapore, Canada - Pacific Alliance Free Trade Agreement",
+   "state": "S",
+   "yr": "2022",
+   "pair": "PA",
+   "url": "https://aric.adb.org/fta.php?id=369&ssid=3",
+   "detail": "https://aric.adb.org/fta/australia-new-zealand-pacific-alliance(mexico,-chile,-peru-and-colombia)-fta",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2017-06-0"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2022-0-0"
+    ]
+   ]
+  },
+  {
+   "l": 462,
+   "name": "Bangladesh-India Free Trade Agreement",
+   "state": "P",
+   "yr": "2018",
+   "pair": "BDIN",
+   "url": "https://aric.adb.org/fta.php?id=396&ssid=3",
+   "detail": "https://aric.adb.org/fta/bangladesh-india-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2018-09-26"
+    ]
+   ]
+  },
+  {
+   "l": 464,
+   "name": "Bangladesh-Malaysia Free Trade Agreement",
+   "state": "P",
+   "yr": "2021",
+   "pair": "BDMY",
+   "url": "https://aric.adb.org/fta.php?id=417&ssid=3",
+   "detail": "https://aric.adb.org/fta/bangladesh-malaysia-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2021-05-07"
+    ]
+   ]
+  },
+  {
+   "l": 467,
+   "name": "Bangladesh-Pakistan Free Trade Agreement",
+   "state": "N",
+   "yr": "2003",
+   "pair": "BDPK",
+   "url": "https://aric.adb.org/fta.php?id=163&ssid=3",
+   "detail": "https://aric.adb.org/fta/pakistan-bangladesh-free-trade-agreement",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2003-11-16"
+    ]
+   ]
+  },
+  {
+   "l": 469,
+   "name": "Bangladesh-People's Republic of China Free Trade Agreement",
+   "state": "P",
+   "yr": "2016",
+   "pair": "BDCN",
+   "url": "https://aric.adb.org/fta.php?id=359&ssid=3",
+   "detail": "https://aric.adb.org/fta/peoples-republic-of-china-bangladesh-fta",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2016-0-0"
+    ]
+   ]
+  },
+  {
+   "l": 471,
+   "name": "Bangladesh-Sri Lanka Free Trade Agreement",
+   "state": "N",
+   "yr": "2021",
+   "pair": "BDLK",
+   "url": "https://aric.adb.org/fta.php?id=348&ssid=3",
+   "detail": "https://aric.adb.org/fta/bangladesh-sri-lanka-free-trade-agreement",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2021-06-16"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2016-0-0"
+    ]
+   ]
+  },
+  {
+   "l": 474,
+   "name": "Bangladesh-Thailand Free Trade Agreement",
+   "state": "P",
+   "yr": "2020",
+   "pair": "BDTH",
+   "url": "https://aric.adb.org/fta.php?id=404&ssid=3",
+   "detail": "https://aric.adb.org/fta/bangladesh-thailand-fta",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2020-0-0"
+    ]
+   ]
+  },
+  {
+   "l": 476,
+   "name": "Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation (BIMSTEC) Free Trade Area",
+   "state": "N",
+   "yr": "2014",
+   "pair": "BIM",
+   "url": "https://aric.adb.org/fta.php?id=64&ssid=3",
+   "detail": "https://aric.adb.org/fta/bay-of-bengal-initiative-for-multi-sectoral-technical-and-economic-cooperation-(bimstec)-free-trade-area",
+   "milestones": [
+    [
+     "(FA) signed",
+     "2004-09-07"
+    ],
+    [
+     "Negotiations launched",
+     "2014-0-0"
+    ]
+   ]
+  },
+  {
+   "l": 482,
+   "name": "Brunei Darussalam-Japan Free Trade Agreement",
+   "state": "A",
+   "yr": "2008",
+   "pair": "BNJP",
+   "url": "https://aric.adb.org/fta.php?id=143&ssid=3",
+   "detail": "https://aric.adb.org/fta/japan-brunei-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2008-07-31"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2007-06-18"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2005-12-0"
+    ],
+    [
+     "Negotiations launched",
+     "2006-06-0"
+    ]
+   ]
+  },
+  {
+   "l": 483,
+   "name": "Brunei Darussalam-Pakistan Free Trade Agreement",
+   "state": "P",
+   "yr": "2007",
+   "pair": "BNPK",
+   "url": "https://aric.adb.org/fta.php?id=214&ssid=3",
+   "detail": "https://aric.adb.org/fta/pakistan-brunei-darussalam-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2007-08-0"
+    ]
+   ]
+  },
+  {
+   "l": 485,
+   "name": "Brunei Darussalam-United States Free Trade Agreement",
+   "state": "P",
+   "yr": "2002",
+   "pair": "BNUS",
+   "url": "https://aric.adb.org/fta.php?id=173&ssid=3",
+   "detail": "https://aric.adb.org/fta/united-states-brunei-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2002-12-16"
+    ]
+   ]
+  },
+  {
+   "l": 487,
+   "name": "Cambodia-[Republic of] Korea Free Trade Agreement",
+   "state": "A",
+   "yr": "2022",
+   "pair": "KHKR",
+   "url": "https://aric.adb.org/fta.php?id=405&ssid=3",
+   "detail": "https://aric.adb.org/fta/cambodia-republic-of-korea-fta",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2022-12-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2021-10-26"
+    ],
+    [
+     "Negotiations launched",
+     "2020-07-09"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2019-11-25"
+    ]
+   ]
+  },
+  {
+   "l": 489,
+   "name": "Cambodia-Eurasian Economic Union FTA",
+   "state": "P",
+   "yr": "2017",
+   "pair": "KHEA",
+   "url": "https://aric.adb.org/fta.php?id=357&ssid=3",
+   "detail": "https://aric.adb.org/fta/cambodia-eurasian-economic-union-fta",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2017-0-0"
+    ]
+   ]
+  },
+  {
+   "l": 491,
+   "name": "Cambodia-People's Republic of China Free Trade Agreement",
+   "state": "A",
+   "yr": "2022",
+   "pair": "KHCN",
+   "url": "https://aric.adb.org/fta.php?id=406&ssid=3",
+   "detail": "https://aric.adb.org/fta.php?id=406&ssid=3",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2022-01-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2020-10-12"
+    ],
+    [
+     "Negotiations launched",
+     "2020-01-05"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2019-12-05"
+    ]
+   ]
+  },
+  {
+   "l": 494,
+   "name": "Canada-Indonesia Comprehensive Economic Partnership Agreement",
+   "state": "S",
+   "yr": "2024",
+   "pair": "CAID",
+   "url": "https://aric.adb.org/fta.php?id=419&ssid=3",
+   "detail": "https://aric.adb.org/fta/indonesia-canada-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed but not yet In Effect",
+     "2024-12-02"
+    ],
+    [
+     "Negotiations launched",
+     "2021-06-20"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2021-01-11"
+    ]
+   ]
+  },
+  {
+   "l": 498,
+   "name": "Comprehensive and Progressive Agreement for Trans-Pacific Partnership",
+   "state": "A",
+   "yr": "2018",
+   "pair": "CPT",
+   "url": "https://aric.adb.org/fta.php?id=384&ssid=3",
+   "detail": "https://aric.adb.org/fta/comprehensive-and-progressive-agreement-for-trans-pacific-partnership",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2018-12-30"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2018-03-08"
+    ],
+    [
+     "Negotiations launched",
+     "2018-0-0"
+    ]
+   ]
+  },
+  {
+   "l": 499,
+   "name": "Comprehensive Economic Partnership for East Asia (CEPEA/ASEAN+6)",
+   "state": "P",
+   "yr": "2005",
+   "pair": "CEPEA",
+   "url": "https://aric.adb.org/fta.php?id=221&ssid=3",
+   "detail": "https://aric.adb.org/fta/comprehensive-economic-partnership-for-east-asia-(cepea-asean6)",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2005-12-14"
+    ]
+   ]
+  },
+  {
+   "l": 501,
+   "name": "Customs Union of Russia-Belarus-Kazakhstan-New Zealand Free Trade Agreement",
+   "state": "N",
+   "yr": "2010",
+   "pair": "EANZ",
+   "url": "https://aric.adb.org/fta.php?id=265&ssid=3",
+   "detail": "https://aric.adb.org/fta/new-zealand-customs-union-of-russia-belarus-kazakhstan-free-trade-agreement",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2010-0-0"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2010-06-0"
+    ]
+   ]
+  },
+  {
+   "l": 505,
+   "name": "East Asia Free Trade Area (ASEAN+3)",
+   "state": "P",
+   "yr": "2004",
+   "pair": "EAFTA",
+   "url": "https://aric.adb.org/fta.php?id=136&ssid=3",
+   "detail": "https://aric.adb.org/fta/east-asia-free-trade-area-(asean3)",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2004-11-29"
+    ]
+   ]
+  },
+  {
+   "l": 506,
+   "name": "Economic and Trade Agreement Between the Government of the United States of America and the Government of the People’s Republic of China",
+   "state": "A",
+   "yr": "2020",
+   "pair": "USCN",
+   "url": "https://aric.adb.org/fta.php?id=402&ssid=3",
+   "detail": "https://aric.adb.org/fta/economic-and-trade-agreement-between-the-government-of-the-united-states-of-america-and-the-government-of-the-peoples-republic-of-china",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2020-02-14"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2020-01-15"
+    ]
+   ]
+  },
+  {
+   "l": 513,
+   "name": "Eurasian Economic Union (EEU)-Pakistan Free Trade Agreement",
+   "state": "P",
+   "yr": "2015",
+   "pair": "EAPK",
+   "url": "https://aric.adb.org/fta.php?id=329&ssid=3",
+   "detail": "https://aric.adb.org/fta/pakistan-eurasian-economic-union(eeu)-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2015-08-26"
+    ]
+   ]
+  },
+  {
+   "l": 515,
+   "name": "Eurasian Economic Union (EEU)-Singapore Free Trade Agreement",
+   "state": "S",
+   "yr": "2019",
+   "pair": "EASG",
+   "url": "https://aric.adb.org/fta.php?id=331&ssid=3",
+   "detail": "https://aric.adb.org/fta/singapore-eurasian-economic-union(eeu)free-trade-agreement",
+   "milestones": [
+    [
+     "Signed but not yet In Effect",
+     "2019-10-01"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2015-12-31"
+    ],
+    [
+     "Negotiations launched",
+     "2016-0-0"
+    ]
+   ]
+  },
+  {
+   "l": 522,
+   "name": "Eurasian Economic Union-Mongolia FTA",
+   "state": "N",
+   "yr": "2024",
+   "pair": "EAMN",
+   "url": "https://aric.adb.org/fta.php?id=412&ssid=3",
+   "detail": "https://aric.adb.org/fta/eurasian-economic-union-mongolia-fta",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2024-05-08"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2020-09-15"
+    ]
+   ]
+  },
+  {
+   "l": 526,
+   "name": "Free Trade Area of the Asia Pacific",
+   "state": "P",
+   "yr": "2014",
+   "pair": "FTAAP",
+   "url": "https://aric.adb.org/fta.php?id=381&ssid=3",
+   "detail": "https://aric.adb.org/fta/free-trade-area-of-the-asia-pacific",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2014-0-0"
+    ]
+   ]
+  },
+  {
+   "l": 555,
+   "name": "Hong Kong [, China] and Macao Closer Economic Partnership Arrangement",
+   "state": "A",
+   "yr": "2017",
+   "pair": "HKMO",
+   "url": "https://aric.adb.org/fta.php?id=333&ssid=3",
+   "detail": "https://aric.adb.org/fta/hong-kong%5Bchina%5D-and-macao-closer-economic-partnership-arrangement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2017-10-27"
+    ],
+    [
+     "Negotiations launched",
+     "2015-10-09"
+    ]
+   ]
+  },
+  {
+   "l": 558,
+   "name": "Hong Kong [, China] and Peru Free Trade Agreement",
+   "state": "S",
+   "yr": "2024",
+   "pair": "HKPE",
+   "url": "https://aric.adb.org/fta.php?id=436&ssid=3",
+   "detail": "https://aric.adb.org/fta/hong-kong-china-and-peru-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed but not yet In Effect",
+     "2024-11-15"
+    ],
+    [
+     "Negotiations launched",
+     "2023-01-30"
+    ]
+   ]
+  },
+  {
+   "l": 562,
+   "name": "Hong Kong, China-New Zealand Closer Economic Partnership Agreement",
+   "state": "A",
+   "yr": "2011",
+   "pair": "HKNZ",
+   "url": "https://aric.adb.org/fta.php?id=135&ssid=3",
+   "detail": "https://aric.adb.org/fta/new-zealand-hong-kong-china-closer-economic-partnership-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2011-01-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2010-03-29"
+    ],
+    [
+     "Negotiations launched",
+     "2001-07-0"
+    ]
+   ]
+  },
+  {
+   "l": 564,
+   "name": "Hong-Kong, China-Chile Free Trade Agreement",
+   "state": "A",
+   "yr": "2014",
+   "pair": "HKCL",
+   "url": "https://aric.adb.org/fta.php?id=261&ssid=3",
+   "detail": "https://aric.adb.org/fta/hong-kong-china-chile-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2014-10-09"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2012-09-07"
+    ],
+    [
+     "Negotiations launched",
+     "2012-01-30"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2009-03-20"
+    ]
+   ]
+  },
+  {
+   "l": 565,
+   "name": "India-Australia Economic Cooperation and Trade Agreement",
+   "state": "A",
+   "yr": "2022",
+   "pair": "INAU",
+   "url": "https://aric.adb.org/fta.php?id=428&ssid=3",
+   "detail": "https://aric.adb.org/fta/india-australia-economic-cooperation-and-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2022-12-29"
+    ]
+   ]
+  },
+  {
+   "l": 567,
+   "name": "India-Canada Economic Partnership Agreement",
+   "state": "N",
+   "yr": "2010",
+   "pair": "INCA",
+   "url": "https://aric.adb.org/fta.php?id=244&ssid=3",
+   "detail": "https://aric.adb.org/fta/india-canada-economic-partnership-agreement",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2010-11-16"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2009-01-21"
+    ]
+   ]
+  },
+  {
+   "l": 569,
+   "name": "India-Chile Preferential Trading Agreement",
+   "state": "A",
+   "yr": "2007",
+   "pair": "INCL",
+   "url": "https://aric.adb.org/fta.php?id=72&ssid=3",
+   "detail": "https://aric.adb.org/fta/india-chile-preferential-trading-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2007-09-11"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2006-03-08"
+    ],
+    [
+     "(FA) signed",
+     "2005-01-20"
+    ]
+   ]
+  },
+  {
+   "l": 576,
+   "name": "India-Eurasian Economic Union",
+   "state": "N",
+   "yr": "2017",
+   "pair": "INEA",
+   "url": "https://aric.adb.org/fta.php?id=302&ssid=3",
+   "detail": "https://aric.adb.org/fta/india-customs_union_of_russia__belarus__and_kazakhstan_fta",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2017-06-03"
+    ]
+   ]
+  },
+  {
+   "l": 580,
+   "name": "India-European Union Free Trade Agreement",
+   "state": "N",
+   "yr": "2007",
+   "pair": "INEU",
+   "url": "https://aric.adb.org/fta.php?id=139&ssid=3",
+   "detail": "https://aric.adb.org/fta/india-european-union-free-trade-agreement",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2007-06-28"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2005-09-07"
+    ]
+   ]
+  },
+  {
+   "l": 583,
+   "name": "India-Indonesia Comprehensive Economic Cooperation Arrangement",
+   "state": "N",
+   "yr": "2011",
+   "pair": "INID",
+   "url": "https://aric.adb.org/fta.php?id=184&ssid=3",
+   "detail": "https://aric.adb.org/fta/india-indonesia-comprehensive-economic-cooperation-arrangement",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2011-10-04"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2005-08-08"
+    ]
+   ]
+  },
+  {
+   "l": 589,
+   "name": "India-Japan Comprehensive Economic Partnership Agreement",
+   "state": "A",
+   "yr": "2011",
+   "pair": "INJP",
+   "url": "https://aric.adb.org/fta.php?id=145&ssid=3",
+   "detail": "https://aric.adb.org/fta/japan-india-comprehensive-economic-partnership-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2011-08-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2011-02-15"
+    ],
+    [
+     "Negotiations launched",
+     "2007-01-31"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2004-11-29"
+    ]
+   ]
+  },
+  {
+   "l": 591,
+   "name": "India-Malaysia Comprehensive Economic Cooperation Agreement",
+   "state": "A",
+   "yr": "2011",
+   "pair": "INMY",
+   "url": "https://aric.adb.org/fta.php?id=149&ssid=3",
+   "detail": "https://aric.adb.org/fta/malaysia-india-comprehensive-economic-cooperation-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2011-07-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2011-02-18"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2005-01-17"
+    ],
+    [
+     "Negotiations launched",
+     "2008-01-0"
+    ]
+   ]
+  },
+  {
+   "l": 596,
+   "name": "India-New Zealand Free Trade Agreement",
+   "yr": "2022",
+   "state": "D",
+   "pair": "INNZ",
+   "url": "https://aric.adb.org/fta.php?id=209&ssid=3",
+   "detail": "https://aric.adb.org/fta/new-zealand-india-free-trade-agreement",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2010-04-07"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2007-05-0"
+    ],
+    [
+     "Discontinued",
+     "2022-0-0"
+    ]
+   ]
+  },
+  {
+   "l": 600,
+   "name": "India-People's Republic of China Regional Trading Agreement",
+   "state": "P",
+   "yr": "2003",
+   "pair": "INCN",
+   "url": "https://aric.adb.org/fta.php?id=132&ssid=3",
+   "detail": "https://aric.adb.org/fta/peoples-republic-of-china-india-regional-trading-arrangement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2003-06-23"
+    ]
+   ]
+  },
+  {
+   "l": 601,
+   "name": "India-Peru Free Trade Agreement",
+   "state": "N",
+   "yr": "2017",
+   "pair": "INPE",
+   "url": "https://aric.adb.org/fta.php?id=314&ssid=3",
+   "detail": "https://aric.adb.org/fta/peru-india_free_trade_agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2014-05-30"
+    ],
+    [
+     "Negotiations launched",
+     "2017-03-0"
+    ]
+   ]
+  },
+  {
+   "l": 603,
+   "name": "India-Philippines PTA",
+   "state": "N",
+   "yr": "2023",
+   "pair": "INPH",
+   "url": "https://aric.adb.org/fta.php?id=408&ssid=3",
+   "detail": "https://aric.adb.org/fta/india-philippines-pta",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2023-06-29"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2020-09-30"
+    ]
+   ]
+  },
+  {
+   "l": 605,
+   "name": "India-Republic of Korea Comprehensive Economic Partnership Agreement",
+   "state": "A",
+   "yr": "2010",
+   "pair": "INKR",
+   "url": "https://aric.adb.org/fta.php?id=67&ssid=3",
+   "detail": "https://aric.adb.org/fta/india-korea-comprehensive-economic-partnership-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2010-01-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2009-08-07"
+    ],
+    [
+     "Negotiations launched",
+     "2006-03-23"
+    ]
+   ]
+  },
+  {
+   "l": 607,
+   "name": "India-Russian Federation Comprehensive Economic Cooperation Agreement",
+   "state": "N",
+   "yr": "2023",
+   "pair": "INRU",
+   "url": "https://aric.adb.org/fta.php?id=208&ssid=3",
+   "detail": "https://aric.adb.org/fta/india-russian-federation-comprehensive-economic-cooperation-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2006-02-06"
+    ],
+    [
+     "Negotiations launched",
+     "2023-0-0"
+    ]
+   ]
+  },
+  {
+   "l": 609,
+   "name": "India-Russian Federation-Eurasian Economic Union Free Trade Agreement",
+   "state": "P",
+   "yr": "2023",
+   "pair": "INEA",
+   "url": "https://aric.adb.org/fta.php?id=437&ssid=3",
+   "detail": "https://aric.adb.org/fta/india-russian-federation-eurasian-economic-union-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2023-0-0"
+    ]
+   ]
+  },
+  {
+   "l": 610,
+   "name": "India-Singapore Comprehensive Economic Cooperation Agreement",
+   "state": "A",
+   "yr": "2005",
+   "pair": "INSG",
+   "url": "https://aric.adb.org/fta.php?id=18&ssid=3",
+   "detail": "https://aric.adb.org/fta/india-singapore-comprehensive-economic-cooperation-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2005-08-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2005-06-29"
+    ]
+   ]
+  },
+  {
+   "l": 614,
+   "name": "India-Sri Lanka Free Trade Agreement",
+   "state": "A",
+   "yr": "2001",
+   "pair": "INLK",
+   "url": "https://aric.adb.org/fta.php?id=19&ssid=3",
+   "detail": "https://aric.adb.org/fta/india-sri-lanka-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2001-12-15"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "1998-12-28"
+    ]
+   ]
+  },
+  {
+   "l": 618,
+   "name": "India-Taipei,China FTA",
+   "state": "N",
+   "yr": "2021",
+   "pair": "INTW",
+   "url": "https://aric.adb.org/fta.php?id=307&ssid=3",
+   "detail": "https://aric.adb.org/fta/taipei_china-india_fta",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2014-05-28"
+    ],
+    [
+     "Negotiations launched",
+     "2021-12-0"
+    ]
+   ]
+  },
+  {
+   "l": 619,
+   "name": "India-Thailand Free Trade Area",
+   "state": "N",
+   "yr": "2014",
+   "pair": "INTH",
+   "url": "https://aric.adb.org/fta.php?id=66&ssid=3",
+   "detail": "https://aric.adb.org/fta/india-thailand-free-trade-area",
+   "milestones": [
+    [
+     "(FA) signed",
+     "2004-00-0"
+    ],
+    [
+     "Negotiations launched",
+     "2014-01-0"
+    ]
+   ]
+  },
+  {
+   "l": 632,
+   "name": "Indonesia-Chile Free Trade Agreement",
+   "state": "A",
+   "yr": "2019",
+   "pair": "IDCL",
+   "url": "https://aric.adb.org/fta.php?id=262&ssid=3",
+   "detail": "https://aric.adb.org/fta/indonesia-chile-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2019-10-08"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2017-12-14"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2008-0-0"
+    ],
+    [
+     "Negotiations launched",
+     "2014-0-0"
+    ]
+   ]
+  },
+  {
+   "l": 636,
+   "name": "Indonesia-Eurasian Economic Union",
+   "state": "N",
+   "yr": "2023",
+   "pair": "IDEA",
+   "url": "https://aric.adb.org/fta.php?id=345&ssid=3",
+   "detail": "https://aric.adb.org/fta/indonesia-eurasian-economic-union",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2023-04-03"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2016-0-0"
+    ]
+   ]
+  },
+  {
+   "l": 639,
+   "name": "Indonesia-European Union Comprehensive Economic Partnership Agreement",
+   "state": "N",
+   "yr": "2016",
+   "pair": "IDEU",
+   "url": "https://aric.adb.org/fta.php?id=319&ssid=3",
+   "detail": "https://aric.adb.org/fta/indonesia-european-union-comprehensive-economic-partnership-agreement",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2016-07-18"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2011-01-01"
+    ]
+   ]
+  },
+  {
+   "l": 645,
+   "name": "Indonesia-Japan Economic Partnership Agreement",
+   "state": "A",
+   "yr": "2008",
+   "pair": "IDJP",
+   "url": "https://aric.adb.org/fta.php?id=68&ssid=3",
+   "detail": "https://aric.adb.org/fta/japan-indonesia-economic-partnership-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2008-07-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2007-08-20"
+    ],
+    [
+     "Negotiations launched",
+     "2005-07-0"
+    ]
+   ]
+  },
+  {
+   "l": 654,
+   "name": "Indonesia-Pakistan Free Trade Agreement",
+   "state": "N",
+   "yr": "2019",
+   "pair": "IDPK",
+   "url": "https://aric.adb.org/fta.php?id=429&ssid=3",
+   "detail": "https://aric.adb.org/fta/indonesia-pakistan-free-trade-agreement",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2019-0-0"
+    ]
+   ]
+  },
+  {
+   "l": 655,
+   "name": "Indonesia-Pakistan Preferential Trade Agreement",
+   "state": "A",
+   "yr": "2013",
+   "pair": "IDPK",
+   "url": "https://aric.adb.org/fta.php?id=155&ssid=3",
+   "detail": "https://aric.adb.org/fta/pakistan-indonesia-preferential-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2013-09-13"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2012-02-03"
+    ],
+    [
+     "(FA) signed",
+     "2005-11-24"
+    ]
+   ]
+  },
+  {
+   "l": 657,
+   "name": "Indonesia-Peru Comprehensive Economic Partnership Agreement",
+   "state": "N",
+   "yr": "2023",
+   "pair": "IDPE",
+   "url": "https://aric.adb.org/fta.php?id=309&ssid=3",
+   "detail": "https://aric.adb.org/fta/indonesia-peru_fta",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2023-08-15"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2014-03-05"
+    ]
+   ]
+  },
+  {
+   "l": 663,
+   "name": "Indonesia-Sri Lanka Free Trade Agreement",
+   "state": "N",
+   "yr": "2024",
+   "pair": "IDLK",
+   "url": "https://aric.adb.org/fta.php?id=399&ssid=3",
+   "detail": "https://aric.adb.org/fta/indonesia-sri-lanka-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2018-0-0"
+    ],
+    [
+     "Negotiations launched",
+     "2024-0-0"
+    ]
+   ]
+  },
+  {
+   "l": 666,
+   "name": "Indonesia-Taipei,China FTA",
+   "state": "P",
+   "yr": "2011",
+   "pair": "IDTW",
+   "url": "https://aric.adb.org/fta.php?id=306&ssid=3",
+   "detail": "https://aric.adb.org/fta/taipei_china-indonesia_fta",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2011-08-05"
+    ]
+   ]
+  },
+  {
+   "l": 673,
+   "name": "Indonesia-United States Free Trade Agreement",
+   "state": "P",
+   "yr": "1997",
+   "pair": "IDUS",
+   "url": "https://aric.adb.org/fta.php?id=175&ssid=3",
+   "detail": "https://aric.adb.org/fta/united-states-indonesia-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "1997-00-0"
+    ]
+   ]
+  },
+  {
+   "l": 677,
+   "name": "Japan-Bangladesh Economic Partnership Agreement",
+   "state": "P",
+   "yr": "2023",
+   "pair": "JPBD",
+   "url": "https://aric.adb.org/fta.php?id=447&ssid=3",
+   "detail": "https://aric.adb.org/fta/japan-bangladesh-economic-partnership-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2023-0-0"
+    ]
+   ]
+  },
+  {
+   "l": 679,
+   "name": "Japan-Canada Economic Partnership Agreement",
+   "state": "N",
+   "yr": "2012",
+   "pair": "JPCA",
+   "url": "https://aric.adb.org/fta.php?id=144&ssid=3",
+   "detail": "https://aric.adb.org/fta/japan-canada-economic-partnership-agreement",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2012-11-26"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2011-02-23"
+    ]
+   ]
+  },
+  {
+   "l": 682,
+   "name": "Japan-European Union Economic Partnership Agreement",
+   "state": "A",
+   "yr": "2019",
+   "pair": "JPEU",
+   "url": "https://aric.adb.org/fta.php?id=286&ssid=3",
+   "detail": "https://aric.adb.org/fta/japan-european-union-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2019-02-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2018-07-17"
+    ],
+    [
+     "Negotiations launched",
+     "2013-04-15"
+    ]
+   ]
+  },
+  {
+   "l": 686,
+   "name": "Japan-Malaysia Economic Partnership Agreement",
+   "state": "A",
+   "yr": "2006",
+   "pair": "JPMY",
+   "url": "https://aric.adb.org/fta.php?id=73&ssid=3",
+   "detail": "https://aric.adb.org/fta/japan-malaysia-economic-partnership-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2006-07-13"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2005-12-13"
+    ],
+    [
+     "Negotiations launched",
+     "2004-01-13"
+    ]
+   ]
+  },
+  {
+   "l": 688,
+   "name": "Japan-Mexico Economic Partnership Agreement",
+   "state": "A",
+   "yr": "2005",
+   "pair": "JPMX",
+   "url": "https://aric.adb.org/fta.php?id=36&ssid=3",
+   "detail": "https://aric.adb.org/fta/japan-mexico-economic-partnership-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2005-04-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2004-09-17"
+    ],
+    [
+     "Negotiations launched",
+     "2002-10-27"
+    ]
+   ]
+  },
+  {
+   "l": 690,
+   "name": "Japan-Mongolia Economic Partnership Agreement",
+   "state": "A",
+   "yr": "2016",
+   "pair": "JPMN",
+   "url": "https://aric.adb.org/fta.php?id=257&ssid=3",
+   "detail": "https://aric.adb.org/fta/japan-mongolia-economic-partnership-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2016-06-07"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2015-02-10"
+    ],
+    [
+     "Negotiations launched",
+     "2012-06-04"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2010-06-24"
+    ]
+   ]
+  },
+  {
+   "l": 691,
+   "name": "Japan-New Zealand Free Trade Agreement",
+   "state": "P",
+   "yr": "2010",
+   "pair": "JPNZ",
+   "url": "https://aric.adb.org/fta.php?id=260&ssid=3",
+   "detail": "https://aric.adb.org/fta/japan-new-zealand-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2010-03-01"
+    ]
+   ]
+  },
+  {
+   "l": 693,
+   "name": "Japan-Pakistan FTA",
+   "state": "P",
+   "yr": "2017",
+   "pair": "JPPK",
+   "url": "https://aric.adb.org/fta.php?id=361&ssid=3",
+   "detail": "https://aric.adb.org/fta/japan-pakistan-fta",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2017-0-0"
+    ]
+   ]
+  },
+  {
+   "l": 695,
+   "name": "Japan-Peru Free Trade Agreement",
+   "state": "A",
+   "yr": "2012",
+   "pair": "JPPE",
+   "url": "https://aric.adb.org/fta.php?id=241&ssid=3",
+   "detail": "https://aric.adb.org/fta/japan-peru-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2012-03-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2011-05-31"
+    ],
+    [
+     "Negotiations launched",
+     "2009-05-25"
+    ]
+   ]
+  },
+  {
+   "l": 697,
+   "name": "Japan-Philippines Economic Partnership Agreement",
+   "state": "A",
+   "yr": "2008",
+   "pair": "JPPH",
+   "url": "https://aric.adb.org/fta.php?id=70&ssid=3",
+   "detail": "https://aric.adb.org/fta/japan-philippines-economic-partnership-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2008-12-11"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2006-09-09"
+    ],
+    [
+     "Negotiations launched",
+     "2004-02-0"
+    ]
+   ]
+  },
+  {
+   "l": 699,
+   "name": "Japan-Republic of Chile Strategic Economic Partnership Agreement",
+   "state": "A",
+   "yr": "2007",
+   "pair": "JPCL",
+   "url": "https://aric.adb.org/fta.php?id=126&ssid=3",
+   "detail": "https://aric.adb.org/fta/japan-chile-economic-partnership-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2007-09-03"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2007-03-27"
+    ],
+    [
+     "Negotiations launched",
+     "2005-11-18"
+    ]
+   ]
+  },
+  {
+   "l": 700,
+   "name": "Japan-Republic of Korea Free Trade Agreement",
+   "state": "N",
+   "yr": "2003",
+   "pair": "JPKR",
+   "url": "https://aric.adb.org/fta.php?id=127&ssid=3",
+   "detail": "https://aric.adb.org/fta/japan-republic-of-korea-free-trade-agreement",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2003-12-22"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2003-11-0"
+    ]
+   ]
+  },
+  {
+   "l": 702,
+   "name": "Japan-Republic of Korea-People's Republic of China Free Trade Agreement",
+   "state": "N",
+   "yr": "2013",
+   "pair": "JP+KR+CN",
+   "url": "https://aric.adb.org/fta.php?id=161&ssid=3",
+   "detail": "https://aric.adb.org/fta/peoples-republic-of-china-japan-korea-free-trade-agreement",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2013-03-26"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2003-00-0"
+    ]
+   ]
+  },
+  {
+   "l": 704,
+   "name": "Japan-Singapore Economic Agreement for a New-Age Partnership",
+   "state": "A",
+   "yr": "2002",
+   "pair": "JPSG",
+   "url": "https://aric.adb.org/fta.php?id=23&ssid=3",
+   "detail": "https://aric.adb.org/fta/japan-singapore-economic-agreement-for-a-new-age-partnership",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2002-11-30"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2002-01-13"
+    ],
+    [
+     "Negotiations launched",
+     "2000-10-20"
+    ]
+   ]
+  },
+  {
+   "l": 706,
+   "name": "Japan-Sri Lanka Free Trade Agreement",
+   "state": "P",
+   "yr": "2015",
+   "pair": "JPLK",
+   "url": "https://aric.adb.org/fta.php?id=320&ssid=3",
+   "detail": "https://aric.adb.org/fta/japan-sri-lanka-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2015-01-01"
+    ]
+   ]
+  },
+  {
+   "l": 711,
+   "name": "Japan-Thailand Economic Partnership Agreement",
+   "state": "A",
+   "yr": "2007",
+   "pair": "JPTH",
+   "url": "https://aric.adb.org/fta.php?id=78&ssid=3",
+   "detail": "https://aric.adb.org/fta/japan-thailand-economic-partnership-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2007-11-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2007-04-03"
+    ],
+    [
+     "Negotiations launched",
+     "2004-02-0"
+    ]
+   ]
+  },
+  {
+   "l": 718,
+   "name": "Japan-United States Digital Trade Agreement",
+   "state": "A",
+   "yr": "2020",
+   "pair": "JPUS",
+   "url": "https://aric.adb.org/fta.php?id=430&ssid=3",
+   "detail": "https://aric.adb.org/fta/japan-united-states-digital-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2020-01-01"
+    ]
+   ]
+  },
+  {
+   "l": 720,
+   "name": "Japan-United States Free Trade Agreement",
+   "state": "A",
+   "yr": "2020",
+   "pair": "JPUS",
+   "url": "https://aric.adb.org/fta.php?id=395&ssid=3",
+   "detail": "https://aric.adb.org/fta/japan-united-states-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2020-01-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2019-10-07"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2018-10-16"
+    ],
+    [
+     "Negotiations launched",
+     "2019-04-0"
+    ]
+   ]
+  },
+  {
+   "l": 722,
+   "name": "Japan-Viet Nam Economic Partnership Agreement",
+   "state": "A",
+   "yr": "2009",
+   "pair": "JPVN",
+   "url": "https://aric.adb.org/fta.php?id=146&ssid=3",
+   "detail": "https://aric.adb.org/fta/japan-viet-nam-economic-partnership-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2009-10-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2008-12-25"
+    ],
+    [
+     "Negotiations launched",
+     "2007-01-01"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2005-12-0"
+    ]
+   ]
+  },
+  {
+   "l": 724,
+   "name": "[Republic of] Korea - Eurasian Economic Union Free Trade Agreement",
+   "state": "N",
+   "yr": "2017",
+   "pair": "KREA",
+   "url": "https://aric.adb.org/fta.php?id=343&ssid=3",
+   "detail": "https://aric.adb.org/fta/%5Brepublic-of%5Dkorea-eurasian-economic-union-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2016-0-0"
+    ],
+    [
+     "Negotiations launched",
+     "2017-04-0"
+    ]
+   ]
+  },
+  {
+   "l": 744,
+   "name": "Republic of Korea-Canada Free Trade Agreement",
+   "state": "A",
+   "yr": "2015",
+   "pair": "KRCA",
+   "url": "https://aric.adb.org/fta.php?id=82&ssid=3",
+   "detail": "https://aric.adb.org/fta/korea-canada-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2015-01-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2014-06-13"
+    ],
+    [
+     "Negotiations launched",
+     "2005-07-28"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2004-11-19"
+    ]
+   ]
+  },
+  {
+   "l": 747,
+   "name": "Republic of Korea-Chile Free Trade Agreement",
+   "state": "A",
+   "yr": "2004",
+   "pair": "KRCL",
+   "url": "https://aric.adb.org/fta.php?id=25&ssid=3",
+   "detail": "https://aric.adb.org/fta/korea-chile-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2004-04-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2003-02-15"
+    ],
+    [
+     "Negotiations launched",
+     "1999-09-0"
+    ]
+   ]
+  },
+  {
+   "l": 754,
+   "name": "Republic of Korea-European Union Digital Trade Agreement",
+   "state": "N",
+   "yr": "2023",
+   "pair": "KREU",
+   "url": "https://aric.adb.org/fta.php?id=451&ssid=3",
+   "detail": "https://aric.adb.org/fta/republic-of-korea-european-union-digital-trade-agreement",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2023-10-31"
+    ]
+   ]
+  },
+  {
+   "l": 756,
+   "name": "Republic of Korea-European Union Free Trade Agreement",
+   "state": "A",
+   "yr": "2011",
+   "pair": "KREU",
+   "url": "https://aric.adb.org/fta.php?id=199&ssid=3",
+   "detail": "https://aric.adb.org/fta/korea-european-union-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2011-07-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2010-10-06"
+    ],
+    [
+     "Negotiations launched",
+     "2007-05-07"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2006-12-13"
+    ]
+   ]
+  },
+  {
+   "l": 762,
+   "name": "Republic of Korea-Malaysia Free Trade Agreement",
+   "state": "N",
+   "yr": "2019",
+   "pair": "KRMY",
+   "url": "https://aric.adb.org/fta.php?id=150&ssid=3",
+   "detail": "https://aric.adb.org/fta/malaysia-korea-free-trade-agreement",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2019-06-27"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2011-05-0"
+    ]
+   ]
+  },
+  {
+   "l": 765,
+   "name": "Republic of Korea-Mexico Free Trade Agreement",
+   "state": "N",
+   "yr": "2006",
+   "pair": "KRMX",
+   "url": "https://aric.adb.org/fta.php?id=116&ssid=3",
+   "detail": "https://aric.adb.org/fta/korea-mexico-strategic-economic-complementation-agreement",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2006-02-0"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2004-10-0"
+    ]
+   ]
+  },
+  {
+   "l": 767,
+   "name": "Republic of Korea-New Zealand Closer Economic Partnership",
+   "state": "A",
+   "yr": "2015",
+   "pair": "KRNZ",
+   "url": "https://aric.adb.org/fta.php?id=187&ssid=3",
+   "detail": "https://aric.adb.org/fta/new-zealand-korea-closer-economic-partnership",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2015-12-20"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2015-03-23"
+    ],
+    [
+     "Negotiations launched",
+     "2008-09-29"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2006-12-08"
+    ]
+   ]
+  },
+  {
+   "l": 769,
+   "name": "Republic of Korea-Pacific Alliance Free Trade Agreement",
+   "state": "N",
+   "yr": "2022",
+   "pair": "KRPA",
+   "url": "https://aric.adb.org/fta.php?id=371&ssid=3",
+   "detail": "https://aric.adb.org/fta/republic-of-korea-pacific-alliance-free-trade-agreement",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2022-06-23"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2018-0-0"
+    ]
+   ]
+  },
+  {
+   "l": 771,
+   "name": "Republic of Korea-Pakistan Free Trade Agreement",
+   "state": "P",
+   "yr": "2013",
+   "pair": "KRPK",
+   "url": "https://aric.adb.org/fta.php?id=313&ssid=3",
+   "detail": "https://aric.adb.org/fta/pakistan-korea_free_trade_agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2013-06-18"
+    ]
+   ]
+  },
+  {
+   "l": 772,
+   "name": "Republic of Korea-Peru Free Trade Agreement",
+   "state": "A",
+   "yr": "2011",
+   "pair": "KRPE",
+   "url": "https://aric.adb.org/fta.php?id=239&ssid=3",
+   "detail": "https://aric.adb.org/fta/korea-peru-fta",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2011-08-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2011-03-21"
+    ],
+    [
+     "Negotiations launched",
+     "2009-03-20"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2008-10-0"
+    ]
+   ]
+  },
+  {
+   "l": 774,
+   "name": "Republic of Korea-Philippines Free Trade Agreement",
+   "state": "A",
+   "yr": "2024",
+   "pair": "KRPH",
+   "url": "https://aric.adb.org/fta.php?id=397&ssid=3",
+   "detail": "https://aric.adb.org/fta/republic-of-korea-philippines-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2024-12-31"
+    ],
+    [
+     "Negotiations launched",
+     "2019-06-03"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2023-09-0"
+    ]
+   ]
+  },
+  {
+   "l": 776,
+   "name": "Republic of Korea-Russia Bilateral Economic Partnership Agreement",
+   "state": "N",
+   "yr": "2019",
+   "pair": "KRRU",
+   "url": "https://aric.adb.org/fta.php?id=253&ssid=3",
+   "detail": "https://aric.adb.org/fta/korea-russia-bilateral-economic-partnership-agreement",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2019-06-20"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2007-10-01"
+    ]
+   ]
+  },
+  {
+   "l": 778,
+   "name": "Republic of Korea-Singapore Digital Trade Agreement",
+   "state": "A",
+   "yr": "2023",
+   "pair": "KRSG",
+   "url": "https://aric.adb.org/fta.php?id=431&ssid=3",
+   "detail": "https://aric.adb.org/fta/republic-of-korea-singapore-digital-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2023-01-14"
+    ]
+   ]
+  },
+  {
+   "l": 780,
+   "name": "Republic of Korea-Singapore Free Trade Agreement",
+   "state": "A",
+   "yr": "2006",
+   "pair": "KRSG",
+   "url": "https://aric.adb.org/fta.php?id=26&ssid=3",
+   "detail": "https://aric.adb.org/fta/korea-singapore-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2006-03-02"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2005-08-04"
+    ],
+    [
+     "Negotiations launched",
+     "2004-01-27"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2003-10-23"
+    ]
+   ]
+  },
+  {
+   "l": 785,
+   "name": "Republic of Korea-Thailand Free Trade Agreement",
+   "state": "N",
+   "yr": "2024",
+   "pair": "KRTH",
+   "url": "https://aric.adb.org/fta.php?id=200&ssid=3",
+   "detail": "https://aric.adb.org/fta/korea-thailand-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2003-08-23"
+    ],
+    [
+     "Negotiations launched",
+     "2024-0-0"
+    ]
+   ]
+  },
+  {
+   "l": 788,
+   "name": "Republic of Korea-United States Free Trade Agreement",
+   "state": "A",
+   "yr": "2012",
+   "pair": "KRUS",
+   "url": "https://aric.adb.org/fta.php?id=125&ssid=3",
+   "detail": "https://aric.adb.org/fta/korea-united-states-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2012-03-15"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2007-06-30"
+    ],
+    [
+     "Negotiations launched",
+     "2006-06-05"
+    ]
+   ]
+  },
+  {
+   "l": 792,
+   "name": "Republic of Korea-Viet Nam Free Trade Agreement",
+   "state": "A",
+   "yr": "2015",
+   "pair": "KRVN",
+   "url": "https://aric.adb.org/fta.php?id=273&ssid=3",
+   "detail": "https://aric.adb.org/fta/korea-viet-nam-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2015-12-20"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2015-05-05"
+    ],
+    [
+     "Negotiations launched",
+     "2012-09-03"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2010-06-23"
+    ]
+   ]
+  },
+  {
+   "l": 794,
+   "name": "Laos-Thailand Preferential Trading Arrangement",
+   "state": "A",
+   "yr": "1991",
+   "pair": "LATH",
+   "url": "https://aric.adb.org/fta.php?id=32&ssid=3",
+   "detail": "https://aric.adb.org/fta/laos-thailand-preferential-trading-arrangement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "1991-06-20"
+    ]
+   ]
+  },
+  {
+   "l": 796,
+   "name": "Laos-Viet Nam Trading Arrangement",
+   "state": "A",
+   "yr": "2024",
+   "pair": "LAVN",
+   "url": "https://aric.adb.org/fta.php?id=456&ssid=3",
+   "detail": "https://aric.adb.org/fta/laos-vietnam-trading-arrangement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2024-04-08"
+    ]
+   ]
+  },
+  {
+   "l": 797,
+   "name": "Malaysia-Chile Free Trade Agreement",
+   "state": "A",
+   "yr": "2012",
+   "pair": "MYCL",
+   "url": "https://aric.adb.org/fta.php?id=148&ssid=3",
+   "detail": "https://aric.adb.org/fta/malaysia-chile-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2012-04-18"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2010-11-13"
+    ],
+    [
+     "Negotiations launched",
+     "2007-06-05"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2006-01-19"
+    ]
+   ]
+  },
+  {
+   "l": 799,
+   "name": "Malaysia-EU Free Trade Agreement",
+   "state": "N",
+   "yr": "2010",
+   "pair": "MYEU",
+   "url": "https://aric.adb.org/fta.php?id=266&ssid=3",
+   "detail": "https://aric.adb.org/fta/malaysia-eu-free-trade-agreement",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2010-12-06"
+    ]
+   ]
+  },
+  {
+   "l": 806,
+   "name": "Malaysia-Pakistan Closer Economic Partnership Agreement",
+   "state": "A",
+   "yr": "2008",
+   "pair": "MYPK",
+   "url": "https://aric.adb.org/fta.php?id=74&ssid=3",
+   "detail": "https://aric.adb.org/fta/malaysia-pakistan-closer-economic-partnership-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2008-01-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2007-11-08"
+    ],
+    [
+     "Negotiations launched",
+     "2005-04-18"
+    ]
+   ]
+  },
+  {
+   "l": 808,
+   "name": "Malaysia-Sri Lanka Free Trade Agreement",
+   "state": "N",
+   "yr": "2018",
+   "pair": "MYLK",
+   "url": "https://aric.adb.org/fta.php?id=390&ssid=3",
+   "detail": "https://aric.adb.org/fta/malaysia-sri-lanka-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2013-10-0"
+    ],
+    [
+     "Negotiations launched",
+     "2018-0-0"
+    ]
+   ]
+  },
+  {
+   "l": 815,
+   "name": "Malaysia-United States Free Trade Agreement",
+   "state": "N",
+   "yr": "2006",
+   "pair": "MYUS",
+   "url": "https://aric.adb.org/fta.php?id=186&ssid=3",
+   "detail": "https://aric.adb.org/fta/united-states-malaysia-free-trade-agreement",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2006-06-12"
+    ]
+   ]
+  },
+  {
+   "l": 819,
+   "name": "Marshall Islands-United States Compact of Free Association",
+   "state": "A",
+   "yr": "2004",
+   "pair": "MHUS",
+   "url": "https://aric.adb.org/fta.php?id=49&ssid=3",
+   "detail": "https://aric.adb.org/fta/united-states-marshall-islands-compact-of-free-association",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2004-05-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2003-04-30"
+    ]
+   ]
+  },
+  {
+   "l": 821,
+   "name": "Melanesian Spearhead Group",
+   "state": "A",
+   "yr": "1993",
+   "pair": "MSG",
+   "url": "https://aric.adb.org/fta.php?id=12&ssid=3",
+   "detail": "https://aric.adb.org/fta/melanesian-spearhead-group",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "1993-07-22"
+    ]
+   ]
+  },
+  {
+   "l": 823,
+   "name": "Micronesia-United States Compact of Free Association",
+   "state": "A",
+   "yr": "2004",
+   "pair": "FMUS",
+   "url": "https://aric.adb.org/fta.php?id=50&ssid=3",
+   "detail": "https://aric.adb.org/fta/united-states-micronesia-compact-of-free-association",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2004-06-25"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2003-05-14"
+    ]
+   ]
+  },
+  {
+   "l": 824,
+   "name": "Mongolia-People's Republic of China Free Trade Agreement",
+   "state": "P",
+   "yr": "2010",
+   "pair": "MNCN",
+   "url": "https://aric.adb.org/fta.php?id=268&ssid=3",
+   "detail": "https://aric.adb.org/fta/peoples-republic-of-china-mongolia-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2010-05-0"
+    ]
+   ]
+  },
+  {
+   "l": 826,
+   "name": "Mongolia-Republic of Korea Free Trade Agreement",
+   "state": "N",
+   "yr": "2023",
+   "pair": "MNKR",
+   "url": "https://aric.adb.org/fta.php?id=274&ssid=3",
+   "detail": "https://aric.adb.org/fta/korea-mongolia-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2016-07-17"
+    ],
+    [
+     "Negotiations launched",
+     "2023-0-0"
+    ]
+   ]
+  },
+  {
+   "l": 828,
+   "name": "Myanmar-US FTA",
+   "state": "N",
+   "yr": "2013",
+   "pair": "MMUS",
+   "url": "https://aric.adb.org/fta.php?id=300&ssid=3",
+   "detail": "https://aric.adb.org/fta/myanmar-us_fta",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2013-05-22"
+    ]
+   ]
+  },
+  {
+   "l": 834,
+   "name": "New Zealand-EU FTA",
+   "state": "A",
+   "yr": "2024",
+   "pair": "NZEU",
+   "url": "https://aric.adb.org/fta.php?id=311&ssid=3",
+   "detail": "https://aric.adb.org/fta/new_zealand-eu_fta",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2024-05-01"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2014-03-26"
+    ],
+    [
+     "Negotiations launched",
+     "2018-0-0"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2023-07-0"
+    ]
+   ]
+  },
+  {
+   "l": 837,
+   "name": "New Zealand-Malaysia Free Trade Agreement",
+   "state": "A",
+   "yr": "2010",
+   "pair": "NZMY",
+   "url": "https://aric.adb.org/fta.php?id=75&ssid=3",
+   "detail": "https://aric.adb.org/fta/malaysia-new-zealand-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2010-08-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2009-10-26"
+    ],
+    [
+     "Negotiations launched",
+     "2005-05-16"
+    ]
+   ]
+  },
+  {
+   "l": 839,
+   "name": "New Zealand-Mexico Free Trade Agreement",
+   "state": "P",
+   "yr": "2002",
+   "pair": "NZMX",
+   "url": "https://aric.adb.org/fta.php?id=151&ssid=3",
+   "detail": "https://aric.adb.org/fta/new-zealand-mexico-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2002-10-23"
+    ]
+   ]
+  },
+  {
+   "l": 841,
+   "name": "New Zealand-People's Republic of China Free Trade Agreement",
+   "state": "A",
+   "yr": "2008",
+   "pair": "NZCN",
+   "url": "https://aric.adb.org/fta.php?id=101&ssid=3",
+   "detail": "https://aric.adb.org/fta/new-zealand-peoples-republic-of-china-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2008-10-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2008-04-07"
+    ],
+    [
+     "(FA) signed",
+     "2004-12-06"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2004-04-14"
+    ]
+   ]
+  },
+  {
+   "l": 843,
+   "name": "New Zealand-Singapore Closer Economic Partnership",
+   "state": "A",
+   "yr": "2001",
+   "pair": "NZSG",
+   "url": "https://aric.adb.org/fta.php?id=33&ssid=3",
+   "detail": "https://aric.adb.org/fta/new-zealand-singapore-closer-economic-partnership",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2001-01-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2000-11-14"
+    ]
+   ]
+  },
+  {
+   "l": 844,
+   "name": "New Zealand-Sri Lanka FTA",
+   "state": "P",
+   "yr": "2017",
+   "pair": "NZLK",
+   "url": "https://aric.adb.org/fta.php?id=362&ssid=3",
+   "detail": "https://aric.adb.org/fta/new-zealand-sri-lanka-fta",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2017-0-0"
+    ]
+   ]
+  },
+  {
+   "l": 846,
+   "name": "New Zealand-Taipei,China Economic Cooperation Agreement",
+   "state": "A",
+   "yr": "2013",
+   "pair": "NZTW",
+   "url": "https://aric.adb.org/fta.php?id=279&ssid=3",
+   "detail": "https://aric.adb.org/fta/new-zealand-taipeichina-economic-cooperation-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2013-12-01"
+    ],
+    [
+     "Negotiations launched",
+     "2012-05-01"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2011-10-25"
+    ]
+   ]
+  },
+  {
+   "l": 848,
+   "name": "New Zealand-Thailand Closer Economic Partnership Agreement",
+   "state": "A",
+   "yr": "2005",
+   "pair": "NZTH",
+   "url": "https://aric.adb.org/fta.php?id=45&ssid=3",
+   "detail": null,
+   "milestones": []
+  },
+  {
+   "l": 852,
+   "name": "Pacific ACP-EC Economic Partnership Agreement",
+   "state": "A",
+   "yr": "2014",
+   "pair": "EUISL",
+   "url": "https://aric.adb.org/fta.php?id=108&ssid=3",
+   "detail": "https://aric.adb.org/fta/pacific-acp-ec-economic-partnership-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2014-07-17"
+    ],
+    [
+     "Negotiations launched",
+     "2004-09-10"
+    ]
+   ]
+  },
+  {
+   "l": 853,
+   "name": "Pacific Agreement on Closer Economic Relations (PACER) Plus",
+   "state": "A",
+   "yr": "2020",
+   "pair": "PAC",
+   "url": "https://aric.adb.org/fta.php?id=242&ssid=3",
+   "detail": "https://aric.adb.org/fta/pacific-agreement-on-closer-economic-relations-(pacer)-plus",
+   "milestones": [
+    [
+     "Signed but not yet In Effect",
+     "2017-06-14"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2009-06-17"
+    ],
+    [
+     "Negotiations launched",
+     "2009-08-0"
+    ],
+    [
+     "Signed and In Effect",
+     "2020-12-0"
+    ]
+   ]
+  },
+  {
+   "l": 855,
+   "name": "Pacific Island Countries Trade Agreement",
+   "state": "A",
+   "yr": "2003",
+   "pair": "PICTA",
+   "url": "https://aric.adb.org/fta.php?id=34&ssid=3",
+   "detail": "https://aric.adb.org/fta/pacific-island-countries-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2003-04-13"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2001-08-18"
+    ],
+    [
+     "Negotiations launched",
+     "2000-08-28"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "1999-06-01"
+    ]
+   ]
+  },
+  {
+   "l": 857,
+   "name": "Pakistan-European Union Free Trade Agreement",
+   "state": "P",
+   "yr": "2009",
+   "pair": "PKEU",
+   "url": "https://aric.adb.org/fta.php?id=245&ssid=3",
+   "detail": "https://aric.adb.org/fta/pakistan-european-union-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2009-06-17"
+    ]
+   ]
+  },
+  {
+   "l": 873,
+   "name": "Pakistan-People's Republic of China Free Trade Agreement",
+   "state": "A",
+   "yr": "2007",
+   "pair": "PKCN",
+   "url": "https://aric.adb.org/fta.php?id=95&ssid=3",
+   "detail": "https://aric.adb.org/fta/peoples-republic-of-china-pakistan-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2007-07-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2006-11-24"
+    ],
+    [
+     "Negotiations launched",
+     "2005-04-05"
+    ]
+   ]
+  },
+  {
+   "l": 875,
+   "name": "Pakistan-Philippines Free Trade Agreement",
+   "state": "P",
+   "yr": "2004",
+   "pair": "PKPH",
+   "url": "https://aric.adb.org/fta.php?id=157&ssid=3",
+   "detail": "https://aric.adb.org/fta/pakistan-philippines-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2004-04-01"
+    ]
+   ]
+  },
+  {
+   "l": 879,
+   "name": "Pakistan-Singapore Free Trade Agreement",
+   "state": "N",
+   "yr": "2005",
+   "pair": "PKSG",
+   "url": "https://aric.adb.org/fta.php?id=106&ssid=3",
+   "detail": "https://aric.adb.org/fta/pakistan-singapore-free-trade-agreement",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2005-08-24"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2004-02-0"
+    ]
+   ]
+  },
+  {
+   "l": 880,
+   "name": "Pakistan-Sri Lanka Free Trade Agreement",
+   "state": "A",
+   "yr": "2005",
+   "pair": "PKLK",
+   "url": "https://aric.adb.org/fta.php?id=35&ssid=3",
+   "detail": "https://aric.adb.org/fta/pakistan-sri-lanka-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2005-06-12"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2002-08-01"
+    ]
+   ]
+  },
+  {
+   "l": 886,
+   "name": "Pakistan-Thailand Free Trade Agreement",
+   "state": "N",
+   "yr": "2015",
+   "pair": "PKTH",
+   "url": "https://aric.adb.org/fta.php?id=159&ssid=3",
+   "detail": "https://aric.adb.org/fta/pakistan-thailand-free-trade-agreement",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2015-09-27"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2013-08-21"
+    ]
+   ]
+  },
+  {
+   "l": 889,
+   "name": "Pakistan-US Trade and Investment Framework Agreement",
+   "state": "A",
+   "yr": "2003",
+   "pair": "PKUS",
+   "url": "https://aric.adb.org/fta.php?id=176&ssid=3",
+   "detail": "https://aric.adb.org/fta/united-states-pakistan-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2003-06-25"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2003-03-04"
+    ]
+   ]
+  },
+  {
+   "l": 893,
+   "name": "Pakistan-Viet Nam Free Trade Agreement",
+   "state": "P",
+   "yr": "2015",
+   "pair": "PKVN",
+   "url": "https://aric.adb.org/fta.php?id=328&ssid=3",
+   "detail": "https://aric.adb.org/fta/pakistan-viet-nam-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2015-12-09"
+    ]
+   ]
+  },
+  {
+   "l": 895,
+   "name": "Palau-United States Compact of Free Association",
+   "state": "A",
+   "yr": "1994",
+   "pair": "PWUS",
+   "url": "https://aric.adb.org/fta.php?id=51&ssid=3",
+   "detail": "https://aric.adb.org/fta/united-states-palau-compact-of-free-association",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "1994-10-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "1982-00-0"
+    ]
+   ]
+  },
+  {
+   "l": 897,
+   "name": "People's Republic of China-Canada Free Trade Agreement",
+   "state": "P",
+   "yr": "2016",
+   "pair": "CNCA",
+   "url": "https://aric.adb.org/fta.php?id=344&ssid=3",
+   "detail": "https://aric.adb.org/fta/peoples-republic-of-china-canada-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2016-0-0"
+    ]
+   ]
+  },
+  {
+   "l": 898,
+   "name": "People's Republic of China-Chile Free Trade Agreement",
+   "state": "A",
+   "yr": "2006",
+   "pair": "CNCL",
+   "url": "https://aric.adb.org/fta.php?id=79&ssid=3",
+   "detail": "https://aric.adb.org/fta/peoples-republic-of-china-chile-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2006-10-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2005-11-18"
+    ]
+   ]
+  },
+  {
+   "l": 906,
+   "name": "People's Republic of China-EU Free Trade Agreement",
+   "state": "P",
+   "yr": "2014",
+   "pair": "CNEU",
+   "url": "https://aric.adb.org/fta.php?id=312&ssid=3",
+   "detail": "https://aric.adb.org/fta/peoples_republic_of_china-eu_free_trade_agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2014-03-31"
+    ]
+   ]
+  },
+  {
+   "l": 907,
+   "name": "People's Republic of China-Eurasian Economic Union Free Trade Agreement",
+   "state": "S",
+   "yr": "2018",
+   "pair": "CNEA",
+   "url": "https://aric.adb.org/fta.php?id=385&ssid=3",
+   "detail": "https://aric.adb.org/fta/peoples-republic-of-china-eurasian-economic-union-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed but not yet In Effect",
+     "2018-05-18"
+    ],
+    [
+     "Negotiations launched",
+     "2016-06-25"
+    ]
+   ]
+  },
+  {
+   "l": 909,
+   "name": "People's Republic of China-Fiji Free Trade Agreement",
+   "state": "P",
+   "yr": "2015",
+   "pair": "CNFJ",
+   "url": "https://aric.adb.org/fta.php?id=383&ssid=3",
+   "detail": "https://aric.adb.org/fta/peoples-republic-of-china-fiji-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2015-07-0"
+    ]
+   ]
+  },
+  {
+   "l": 914,
+   "name": "People's Republic of China-Hong Kong, China Closer Economic Partnership Arrangement",
+   "state": "A",
+   "yr": "2004",
+   "pair": "CNHK",
+   "url": "https://aric.adb.org/fta.php?id=37&ssid=3",
+   "detail": "https://aric.adb.org/fta/peoples-republic-of-china-hong-kong-china-closer-economic-partnership-arrangement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2004-01-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2003-06-29"
+    ]
+   ]
+  },
+  {
+   "l": 920,
+   "name": "People's Republic of China-Macao Closer Economic Partnership Arrangement",
+   "state": "A",
+   "yr": "2004",
+   "pair": "CNMO",
+   "url": "https://aric.adb.org/fta.php?id=38&ssid=3",
+   "detail": "https://aric.adb.org/fta/peoples-republic-of-china-macao-closer-economic-partnership-arrangement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2004-01-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2003-10-17"
+    ]
+   ]
+  },
+  {
+   "l": 927,
+   "name": "People's Republic of China-Mexico Free Trade Agreement",
+   "state": "P",
+   "yr": "2017",
+   "pair": "CNMX",
+   "url": "https://aric.adb.org/fta.php?id=370&ssid=3",
+   "detail": "https://aric.adb.org/fta/prc-mexico-fta",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2017-06-0"
+    ]
+   ]
+  },
+  {
+   "l": 936,
+   "name": "People's Republic of China-Papua New Guinea Free Trade Agreement",
+   "state": "P",
+   "yr": "2016",
+   "pair": "CNPG",
+   "url": "https://aric.adb.org/fta.php?id=380&ssid=3",
+   "detail": "https://aric.adb.org/fta/peoples-republic-of-china-papua-new-guinea-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2016-0-0"
+    ]
+   ]
+  },
+  {
+   "l": 938,
+   "name": "People's Republic of China-Peru Free Trade Agreement",
+   "state": "A",
+   "yr": "2010",
+   "pair": "CNPE",
+   "url": "https://aric.adb.org/fta.php?id=202&ssid=3",
+   "detail": "https://aric.adb.org/fta/peoples-republic-of-china-peru-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2010-05-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2009-04-28"
+    ],
+    [
+     "Negotiations launched",
+     "2008-11-21"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2007-09-0"
+    ]
+   ]
+  },
+  {
+   "l": 939,
+   "name": "People's Republic of China-Republic of Korea Free Trade Agreement",
+   "state": "A",
+   "yr": "2015",
+   "pair": "CNKR",
+   "url": "https://aric.adb.org/fta.php?id=162&ssid=3",
+   "detail": "https://aric.adb.org/fta/peoples-republic-of-china-korea-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2015-12-20"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2015-06-01"
+    ],
+    [
+     "Negotiations launched",
+     "2012-05-02"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2006-03-22"
+    ]
+   ]
+  },
+  {
+   "l": 943,
+   "name": "People's Republic of China-Singapore Free Trade Agreement",
+   "state": "A",
+   "yr": "2009",
+   "pair": "CNSG",
+   "url": "https://aric.adb.org/fta.php?id=203&ssid=3",
+   "detail": "https://aric.adb.org/fta/peoples-republic-of-china-singapore-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2009-01-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2008-10-23"
+    ],
+    [
+     "Negotiations launched",
+     "2006-08-25"
+    ]
+   ]
+  },
+  {
+   "l": 946,
+   "name": "People's Republic of China-Sri Lanka Free Trade Agreement",
+   "state": "N",
+   "yr": "2014",
+   "pair": "CNLK",
+   "url": "https://aric.adb.org/fta.php?id=297&ssid=3",
+   "detail": "https://aric.adb.org/fta/peoples_republic_of_china-sri_lanka_free_trade_agreement",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2014-09-23"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2014-02-13"
+    ]
+   ]
+  },
+  {
+   "l": 950,
+   "name": "People's Republic of China-Thailand Free Trade Agreement",
+   "state": "A",
+   "yr": "2003",
+   "pair": "CNTH",
+   "url": "https://aric.adb.org/fta.php?id=65&ssid=3",
+   "detail": "https://aric.adb.org/fta/peoples-republic-of-china-thailand-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2003-10-0"
+    ]
+   ]
+  },
+  {
+   "l": 952,
+   "name": "Philippines-Canada Free Trade Agreement",
+   "state": "P",
+   "yr": "2015",
+   "pair": "PHCA",
+   "url": "https://aric.adb.org/fta.php?id=322&ssid=3",
+   "detail": "https://aric.adb.org/fta/philippines-canada-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2015-01-01"
+    ]
+   ]
+  },
+  {
+   "l": 954,
+   "name": "Philippines-Chile Free Trade Agreement",
+   "state": "P",
+   "yr": "2024",
+   "pair": "PHCL",
+   "url": "https://aric.adb.org/fta.php?id=467&ssid=3",
+   "detail": "https://aric.adb.org/fta/philippines-chile-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2024-0-0"
+    ]
+   ]
+  },
+  {
+   "l": 955,
+   "name": "Philippines-EU Free Trade Agreement",
+   "state": "N",
+   "yr": "2015",
+   "pair": "PHEU",
+   "url": "https://aric.adb.org/fta.php?id=310&ssid=3",
+   "detail": "https://aric.adb.org/fta/philippines-eu_free_trade_agreement",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2015-12-27"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2014-03-10"
+    ]
+   ]
+  },
+  {
+   "l": 959,
+   "name": "Philippines-Mexico Free Trade Agreement",
+   "state": "P",
+   "yr": "2017",
+   "pair": "PHMX",
+   "url": "https://aric.adb.org/fta.php?id=324&ssid=3",
+   "detail": "https://aric.adb.org/fta/philippines-mexico-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2017-0-0"
+    ]
+   ]
+  },
+  {
+   "l": 961,
+   "name": "Philippines-United States Free Trade Association",
+   "yr": "2023",
+   "state": "D",
+   "pair": "PHUS",
+   "url": "https://aric.adb.org/fta.php?id=177&ssid=3",
+   "detail": "https://aric.adb.org/fta/united-states-philippines-free-trade-agreement",
+   "milestones": [
+    [
+     "Discontinued",
+     "2023-04-18"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "1989-00-0"
+    ]
+   ]
+  },
+  {
+   "l": 963,
+   "name": "Preferential Tariff Arrangement-Group of Eight Developing Countries",
+   "state": "A",
+   "yr": "2011",
+   "pair": "D8",
+   "url": "https://aric.adb.org/fta.php?id=134&ssid=3",
+   "detail": "https://aric.adb.org/fta/preferential-tariff-arrangement-group-of-eight-developing-countries",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2011-08-25"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2006-05-13"
+    ]
+   ]
+  },
+  {
+   "l": 964,
+   "name": "Regional Comprehensive Economic Partnership",
+   "state": "A",
+   "yr": "2022",
+   "pair": "RCEP",
+   "url": "https://aric.adb.org/fta.php?id=292&ssid=3",
+   "detail": "https://aric.adb.org/fta/regional-comprehensive-economic-partnership",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2022-01-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2020-11-15"
+    ],
+    [
+     "Negotiations launched",
+     "2013-05-09"
+    ]
+   ]
+  },
+  {
+   "l": 966,
+   "name": "Shanghai Cooperation Organization Free Trade Agreement",
+   "state": "P",
+   "yr": "2003",
+   "pair": "SCO",
+   "url": "https://aric.adb.org/fta.php?id=181&ssid=3",
+   "detail": "https://aric.adb.org/fta/shanghai-cooperation-organization-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2003-09-23"
+    ]
+   ]
+  },
+  {
+   "l": 970,
+   "name": "Singapore-Canada Free Trade Agreement",
+   "state": "N",
+   "yr": "2001",
+   "pair": "SGCA",
+   "url": "https://aric.adb.org/fta.php?id=109&ssid=3",
+   "detail": "https://aric.adb.org/fta/canada-singapore-free-trade-agreement",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2001-10-21"
+    ]
+   ]
+  },
+  {
+   "l": 975,
+   "name": "Singapore-EU Digital Partnership",
+   "state": "S",
+   "yr": "2023",
+   "pair": "SGEU",
+   "url": "https://aric.adb.org/fta.php?id=432&ssid=3",
+   "detail": "https://aric.adb.org/fta/singapore-eu-digital-trade-agreement",
+   "milestones": [
+    [
+     "Signed but not yet In Effect",
+     "2023-02-01"
+    ]
+   ]
+  },
+  {
+   "l": 977,
+   "name": "Singapore-EU Free Trade Agreement",
+   "state": "A",
+   "yr": "2019",
+   "pair": "SGEU",
+   "url": "https://aric.adb.org/fta.php?id=250&ssid=3",
+   "detail": "https://aric.adb.org/fta/singapore-eu-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2019-11-21"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2018-10-19"
+    ],
+    [
+     "Negotiations launched",
+     "2014-10-17"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2009-12-22"
+    ]
+   ]
+  },
+  {
+   "l": 988,
+   "name": "Singapore-Mexico Free Trade Agreement",
+   "state": "N",
+   "yr": "2000",
+   "pair": "SGMX",
+   "url": "https://aric.adb.org/fta.php?id=111&ssid=3",
+   "detail": "https://aric.adb.org/fta/singapore-mexico-free-trade-agreement",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2000-07-0"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "1999-09-0"
+    ]
+   ]
+  },
+  {
+   "l": 991,
+   "name": "Singapore-Peru Free Trade Agreement",
+   "state": "A",
+   "yr": "2009",
+   "pair": "SGPE",
+   "url": "https://aric.adb.org/fta.php?id=113&ssid=3",
+   "detail": "https://aric.adb.org/fta/singapore-peru-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2009-08-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2008-05-28"
+    ],
+    [
+     "Negotiations launched",
+     "2006-02-14"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2004-11-22"
+    ]
+   ]
+  },
+  {
+   "l": 995,
+   "name": "Singapore-Taipei,China FTA",
+   "state": "A",
+   "yr": "2014",
+   "pair": "SGTW",
+   "url": "https://aric.adb.org/fta.php?id=303&ssid=3",
+   "detail": "https://aric.adb.org/fta/singapore-taipei_china_fta",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2014-04-19"
+    ]
+   ]
+  },
+  {
+   "l": 1002,
+   "name": "Singapore-United States Free Trade Agreement",
+   "state": "A",
+   "yr": "2004",
+   "pair": "SGUS",
+   "url": "https://aric.adb.org/fta.php?id=52&ssid=3",
+   "detail": "https://aric.adb.org/fta/united-states-singapore-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2004-01-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2003-05-06"
+    ],
+    [
+     "Negotiations launched",
+     "2000-12-04"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2000-11-16"
+    ]
+   ]
+  },
+  {
+   "l": 1004,
+   "name": "South Asian Free Trade Area",
+   "state": "A",
+   "yr": "2006",
+   "pair": "SAFTA",
+   "url": "https://aric.adb.org/fta.php?id=83&ssid=3",
+   "detail": "https://aric.adb.org/fta/south-asian-free-trade-area",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2006-01-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2004-01-06"
+    ]
+   ]
+  },
+  {
+   "l": 1006,
+   "name": "South Pacific Regional Trade and Economic Cooperation Agreement",
+   "state": "A",
+   "yr": "1981",
+   "pair": "SPA",
+   "url": "https://aric.adb.org/fta.php?id=41&ssid=3",
+   "detail": "https://aric.adb.org/fta/south-pacific-regional-trade-and-economic-cooperation-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "1981-01-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "1980-07-14"
+    ]
+   ]
+  },
+  {
+   "l": 1010,
+   "name": "Sri Lanka-Singapore Free Trade Agreement",
+   "state": "A",
+   "yr": "2018",
+   "pair": "LKSG",
+   "url": "https://aric.adb.org/fta.php?id=167&ssid=3",
+   "detail": "https://aric.adb.org/fta/sri-lanka-singapore-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2018-05-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2018-01-23"
+    ],
+    [
+     "Negotiations launched",
+     "2016-07-18"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2003-08-29"
+    ]
+   ]
+  },
+  {
+   "l": 1011,
+   "name": "Sri Lanka-Thailand Free Trade Agreement",
+   "state": "S",
+   "yr": "2024",
+   "pair": "LKTH",
+   "url": "https://aric.adb.org/fta.php?id=338&ssid=3",
+   "detail": "https://aric.adb.org/fta/thailand-sri-lanka-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2016-04-22"
+    ],
+    [
+     "Negotiations launched",
+     "2018-07-0"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2024-0-0"
+    ]
+   ]
+  },
+  {
+   "l": 1013,
+   "name": "Sri Lanka-United States Free Trade Agreement",
+   "state": "P",
+   "yr": "2002",
+   "pair": "LKUS",
+   "url": "https://aric.adb.org/fta.php?id=179&ssid=3",
+   "detail": "https://aric.adb.org/fta/united-states-sri-lanka-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2002-00-0"
+    ]
+   ]
+  },
+  {
+   "l": 1062,
+   "name": "Taipei,China-United States Free Trade Agreement",
+   "state": "P",
+   "yr": "2002",
+   "pair": "TWUS",
+   "url": "https://aric.adb.org/fta.php?id=180&ssid=3",
+   "detail": "https://aric.adb.org/fta/united-states-taipeichina-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2002-00-0"
+    ]
+   ]
+  },
+  {
+   "l": 1064,
+   "name": "Taipei,China-United States Initiative on 21st Century Trade",
+   "state": "S",
+   "yr": "2023",
+   "pair": "TWUS",
+   "url": "https://aric.adb.org/fta.php?id=439&ssid=3",
+   "detail": null,
+   "milestones": []
+  },
+  {
+   "l": 1075,
+   "name": "Thailand-Canada Free Trade Agreement",
+   "state": "P",
+   "yr": "2012",
+   "pair": "THCA",
+   "url": "https://aric.adb.org/fta.php?id=295&ssid=3",
+   "detail": "https://aric.adb.org/fta/thailand-canada-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2012-03-23"
+    ]
+   ]
+  },
+  {
+   "l": 1077,
+   "name": "Thailand-Chile Free Trade Agreement",
+   "state": "A",
+   "yr": "2015",
+   "pair": "THCL",
+   "url": "https://aric.adb.org/fta.php?id=171&ssid=3",
+   "detail": "https://aric.adb.org/fta/thailand-chile-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2015-11-05"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2013-10-04"
+    ],
+    [
+     "Negotiations launched",
+     "2011-04-11"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2006-03-10"
+    ]
+   ]
+  },
+  {
+   "l": 1080,
+   "name": "Thailand-Eurasian Economic Union Free Trade Agreement",
+   "state": "P",
+   "yr": "2016",
+   "pair": "THEA",
+   "url": "https://aric.adb.org/fta.php?id=347&ssid=3",
+   "detail": "https://aric.adb.org/fta/thailand-eurasian-economic-union-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2016-0-0"
+    ]
+   ]
+  },
+  {
+   "l": 1084,
+   "name": "Thailand-European Union Free Trade Agreement",
+   "state": "N",
+   "yr": "2013",
+   "pair": "THEU",
+   "url": "https://aric.adb.org/fta.php?id=296&ssid=3",
+   "detail": "https://aric.adb.org/fta/thailand-european-union-free-trade-agreement",
+   "milestones": [
+    [
+     "Negotiations launched",
+     "2013-05-27"
+    ]
+   ]
+  },
+  {
+   "l": 1089,
+   "name": "Thailand-Peru Free Trade Agreement",
+   "state": "A",
+   "yr": "2011",
+   "pair": "THPE",
+   "url": "https://aric.adb.org/fta.php?id=119&ssid=3",
+   "detail": "https://aric.adb.org/fta/thailand-peru-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2011-12-31"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2010-11-18"
+    ],
+    [
+     "(FA) signed",
+     "2004-01-29"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2002-07-0"
+    ]
+   ]
+  },
+  {
+   "l": 1093,
+   "name": "Thailand-United States Free Trade Agreement",
+   "state": "N",
+   "yr": "2004",
+   "pair": "THUS",
+   "url": "https://aric.adb.org/fta.php?id=121&ssid=3",
+   "detail": "https://aric.adb.org/fta/united-states-thailand-free-trade-agreement",
+   "milestones": [
+    [
+     "Proposed/Under consultation and study",
+     "2003-10-19"
+    ],
+    [
+     "Negotiations launched",
+     "2004-06-0"
+    ]
+   ]
+  },
+  {
+   "l": 1095,
+   "name": "Trade Preferential System of the Organization of the Islamic Conference",
+   "state": "A",
+   "yr": "2022",
+   "pair": "TPS",
+   "url": "https://aric.adb.org/fta.php?id=105&ssid=3",
+   "detail": "https://aric.adb.org/fta/trade-preferential-system-of-the-organization-of-the-islamic-conference",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2022-07-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2014-01-01"
+    ],
+    [
+     "(FA) signed",
+     "2004-04-0"
+    ]
+   ]
+  },
+  {
+   "l": 1097,
+   "name": "Trans-Pacific Partnership (TPP)",
+   "yr": "2018",
+   "state": "D",
+   "pair": "TPP",
+   "url": "https://aric.adb.org/fta.php?id=258&ssid=3",
+   "detail": "https://aric.adb.org/fta/trans-pacific-partnership-(tpp)",
+   "milestones": [
+    [
+     "Discontinued",
+     "2018-03-23"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2016-02-04"
+    ],
+    [
+     "(FA) signed",
+     "2010-03-15"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2008-09-22"
+    ],
+    [
+     "Negotiations launched",
+     "2010-0-0"
+    ]
+   ]
+  },
+  {
+   "l": 1098,
+   "name": "Trans-Pacific Strategic Economic Partnership Agreement",
+   "state": "A",
+   "yr": "2006",
+   "pair": "P4",
+   "url": "https://aric.adb.org/fta.php?id=46&ssid=3",
+   "detail": "https://aric.adb.org/fta/trans-pacific-strategic-economic-partnership-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2006-05-28"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2005-07-18"
+    ],
+    [
+     "Negotiations launched",
+     "2003-09-24"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2002-10-0"
+    ]
+   ]
+  },
+  {
+   "l": 1118,
+   "name": "Viet Nam-Chile Free Trade Agreement",
+   "state": "A",
+   "yr": "2012",
+   "pair": "VNCL",
+   "url": "https://aric.adb.org/fta.php?id=234&ssid=3",
+   "detail": "https://aric.adb.org/fta/chile-viet-nam-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2012-03-14"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2011-11-11"
+    ],
+    [
+     "Negotiations launched",
+     "2008-01-24"
+    ]
+   ]
+  },
+  {
+   "l": 1120,
+   "name": "Viet Nam-Eurasian Economic Union Free Trade Agreement",
+   "state": "A",
+   "yr": "2016",
+   "pair": "VNEA",
+   "url": "https://aric.adb.org/fta.php?id=269&ssid=3",
+   "detail": null,
+   "milestones": []
+  },
+  {
+   "l": 1123,
+   "name": "Viet Nam-European Union Free Trade Agreement",
+   "state": "A",
+   "yr": "2020",
+   "pair": "VNEU",
+   "url": "https://aric.adb.org/fta.php?id=259&ssid=3",
+   "detail": "https://aric.adb.org/fta/viet-nam-european-union-free-trade-agreement",
+   "milestones": [
+    [
+     "Signed and In Effect",
+     "2020-08-01"
+    ],
+    [
+     "Signed but not yet In Effect",
+     "2019-06-30"
+    ],
+    [
+     "Negotiations launched",
+     "2012-10-08"
+    ],
+    [
+     "Proposed/Under consultation and study",
+     "2010-03-02"
+    ]
+   ]
+  }
+ ],
+ "sources": {
+  "myak0": [
+   "Korea Customs · RCEP status, May 2026",
+   "https://www.customs.go.kr/ftaportalkor/cm/cntnts/cntntsView.do?cntntsId=8240&mi=11020"
+  ],
+  "myasin0": [
+   "Singapore Customs · Circular 15/2021, tariff dates",
+   "https://www.customs.gov.sg/files/businesses/ttsb-roo/circular%2015_2021%20-%20implementation%20of%20rcep%20%28import%29%20%28ver%204%29.pdf#page=9"
+  ],
+  "myavt0": [
+   "Viet Nam MOIT · Decree 84/2023, Myanmar and Philippines",
+   "https://moit.gov.vn/tin-tuc/thong-bao/viet-nam-thuc-hien-thue-nhap-khau-uu-dai-dac-biet-voi-myanmar-philippines-theo-hiep-dinh-rcep.html"
+  ],
+  "nzmya1": [
+   "AP · New Zealand position on Myanmar, 17 February 2022",
+   "https://abc17news.com/news/ap-national-business/2022/02/17/new-zealand-wont-engage-myanmar-in-largest-free-trade-bloc/"
+  ],
+  "myalaa0": [
+   "Enterprise Singapore · RCEP rollout",
+   "https://www.enterprisesg.gov.sg/grow-your-business/go-global/international-agreements/free-trade-agreements/find-an-fta/rcep"
+  ],
+  "pals1": [
+   "New Zealand MFAT · PACER Plus National Interest Analysis, §1.1",
+   "https://www.mfat.govt.nz/assets/Trade-agreements/PACER-Plus/PACER-Plus-National-Interest-Analysis.pdf#page=5"
+  ],
+  "pals0": [
+   "DFAT · 2016–17 annual report, PACER Plus negotiations",
+   "https://www.dfat.gov.au/sites/default/files/2020-01/dfat-annual-report-2016-17.pdf#page=32"
+  ],
+  "eaft0": [
+   "DFAT · PACER Plus National Interest Analysis, §§5–6",
+   "https://www.dfat.gov.au/sites/default/files/pacer-plus-national-interest-analysis.pdf#page=3"
+  ],
+  "picfm3": [
+   "IMF · Pacific Island Countries, chapter 16, PICTA signatures",
+   "https://www.elibrary.imf.org/display/book/9781513507521/ch016.xml"
+  ],
+  "cerpa0": [
+   "India · Chile CEPA negotiation launch, May 2025",
+   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2132899&lang=2&reg=48"
+  ],
+  "pakin0": [
+   "Indonesia · Pakistan trade in goods negotiations, first JNC",
+   "https://www.kemendag.go.id/index.php/berita/pojok-media/indonesia-pakistan-sepakat-perkuat-sektor-perdagangan-barang"
+  ],
+  "jpchi0": [
+   "South Korea, China, Japan agree to promote regional trade as Trump tariffs loom",
+   "https://www.reuters.com/world/asia-pacific/south-korea-china-japan-agree-promote-regional-trade-trump-tariffs-loom-2025-03-30/"
+  ],
+  "shortfta0": [
+   "Deputy USTR Gerrish Discusses Next Steps on Trade with Philippine Economic Ministers | United States Trade Represen",
+   "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2018/may/deputy-ustr-gerrish-discusses-next"
+  ],
+  "panews0": [
+   "New Zealand MFAT · Pacific Alliance talks",
+   "https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-under-negotiation/new-zealand-pacific-alliance-free-trade-agreement/timeline-for-negotiations"
+  ],
+  "afpn0": [
+   "Fiji says it has not withdrawn from PACER Plus trade negotiations - ABC Pacific",
+   "https://www.abc.net.au/pacific/programs/pacificbeat/fiji-says-it-has-not-withdrawn-from-pacer-plus/7849834"
+  ],
+  "eaid0": [
+   "EAEU · Indonesia signature, international treaties",
+   "https://docs.eaeunion.org/en/documents/238/"
+  ],
+  "asea0": [
+   "ASEAN Trade in Goods Agreement (ATIGA) - ASEAN Tariff Finder",
+   "https://tariff-finder.asean.org/index.php?page=atiga"
+  ],
+  "ahk0": [
+   "Trade and Industry Department - Free Trade Agreement between Hong Kong, China and the Association of Southeast Asian Nations",
+   "https://www.tid.gov.hk/en/our_work/trade_and_investment_agreements/ftas/hkasean.html"
+  ],
+  "ahk1": [
+   "Implementation of the Free Trade Agreement and Investment Agreement between Hong Kong, China and the Association of Southeast",
+   "https://www.tid.gov.hk/en/our_work/trade_and_investment_agreements/ftas/hkasean/files/AHKFTA_Legco_Brief_Implementation.pdf#page=1"
+  ],
+  "aan0": [
+   "ASEAN-Australia-New Zealand FTA timeline",
+   "https://www.dfat.gov.au/trade/agreements/in-force/aanzfta/Pages/asean-australia-new-zealand-fta-timeline"
+  ],
+  "ausft0": [
+   "ASEAN-Australia-New Zealand Free Trade Area (AANZFTA)",
+   "https://www.dfat.gov.au/trade/agreements/in-force/aanzfta/asean-australia-new-zealand-free-trade-agreement"
+  ],
+  "apta0": [
+   "Mongolia accedes to the Asia-Pacific Trade Agreement as its seventh member",
+   "https://www.unescap.org/news/mongolia-accedes-asia-pacific-trade-agreement-its-seventh-member"
+  ],
+  "apta2": [
+   "WTO · APTA participants",
+   "https://rtais.wto.org/UI/PublicShowRTAIDCard.aspx?rtaid=140"
+  ],
+  "apc0": [
+   "New Zealand-Pacific Alliance free trade agreement",
+   "https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-under-negotiation/new-zealand-pacific-alliance-free-trade-agreement"
+  ],
+  "jpkr0": [
+   "Japan-China-Republic of Korea Free Trade Agreement",
+   "https://www.mofa.go.jp/ecm/ep/page23e_000337.html"
+  ],
+  "msg0": [
+   "Melanesian Spearhead Group Secretariat",
+   "https://msgsec.info/?lang=EN"
+  ],
+  "euPac0": [
+   "Interim Partnership Agreement between the European Community, of the one part, and the Pacific States, of the other part - Co",
+   "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?docLanguage=en&id=2009024"
+  ],
+  "pacerlist1": [
+   "PACER Plus",
+   "https://www.abf.gov.au/importing-exporting-and-manufacturing/fta/free-trade-agreements/pacer-plus"
+  ],
+  "picta0": [
+   "WTO · PICTA specific dates and party list",
+   "https://rtais.wto.org/UI/PublicShowRTAIDCard.aspx?rtaid=582"
+  ],
+  "picta1": [
+   "Harnessing Trade Policy to Build Climate Resilience: An analysis of adaptation goods and services and their trade barriers in",
+   "https://www.iisd.org/system/files/2026-12/trade-policy-climate-resilience-pacific-island-countries.pdf#page=40"
+  ],
+  "rindia1": [
+   "India’s on-Going Trade Negotiations",
+   "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=200213"
+  ],
+  "spa0": [
+   "Forum Islands - Fiji",
+   "https://www.abf.gov.au/importing-exporting-and-manufacturing/fta/other-preferential-arrangements/forum-islands-fiji"
+  ],
+  "tppa0": [
+   "The United States Officially Withdraws from the Trans-Pacific Partnership",
+   "https://www.ustr.gov/about-us/policy-offices/press-office/press-releases/2017/january/US-Withdraws-From-TPP"
+  ],
+  "eacn4": [
+   "EAEU-China trade and economic coop agrt takes effect",
+   "https://qazinform.com/news/eaeu-china-trade-and-economic-coop-agrt-takes-effect_a3579310/amp"
+  ],
+  "tws0": [
+   "USTR Announces Entry into Force of First Agreement under U.S.-Taiwan Initiative on 21st Century Trade",
+   "https://www.ustr.gov/about-us/policy-offices/press-office/press-releases/2024/december/ustr-announces-entry-force-first-agreement-under-us-taiwan-initiative-21st-century-trade"
+  ],
+  "tws1": [
+   "USTR · Taiwan trade agreements",
+   "https://ustr.gov/sites/default/files/files/Press/Reports/2025NTE.pdf#page=341"
+  ],
+  "auscl0": [
+   "Status of FTA negotiations",
+   "https://www.dfat.gov.au/trade/agreements/Pages/status-of-fta-negotiations"
+  ],
+  "aunz0": [
+   "Australia-India Comprehensive Economic Cooperation Agreement (CECA)",
+   "https://www.dfat.gov.au/trade/agreements/negotiations/aifta/australia-india-comprehensive-economic-cooperation-agreement"
+  ],
+  "aunz1": [
+   "Australia-India Economic Cooperation and Trade Agreement (ECTA)",
+   "https://www.dfat.gov.au/trade/agreements/in-force/australia-india-ecta"
+  ],
+  "nzth1": [
+   "tha- FINAL CEP Joint Report",
+   "https://www.mfat.govt.nz/assets/Trade-agreements/Thailand-NZ-CEP/thai-final-cep-joint-review.pdf#page=7"
+  ],
+  "cain0": [
+   "Minister Sidhu announces entry into force of Canada-Indonesia Comprehensive Economic Partnership Agreement, creating new oppo",
+   "https://www.canada.ca/en/global-affairs/news/2026/12/minister-sidhu-announces-entry-into-force-of-canada-indonesia-comprehensive-economic-partnership-agreement-creating-new-opportunities-for-canadian-.html"
+  ],
+  "indnz0": [
+   "New Zealand-India Free Trade Agreement",
+   "https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-in-force/new-zealand-india-free-trade-agreement"
+  ],
+  "indiaef0": [
+   "WTO · India–Sri Lanka",
+   "https://rtais.wto.org/UI/PublicShowRTAIDCard.aspx?rtaid=72"
+  ],
+  "indth0": [
+   "WTO · India–Thailand framework and protocol",
+   "https://rtais.wto.org/UI/PublicShowRTAIDCard.aspx?rtaid=873"
+  ],
+  "vnla1": [
+   "Treaties database · Laos and Viet Nam",
+   "https://treaty.mofa.gov.vn/en-us/treaties/bilateral-treaties/?page=0&sortByDirection=asc&sortByField=party&year=2024"
+  ],
+  "lkt0": [
+   "Sri Lanka puts India, China trade talks ahead of Africa, Middle East push",
+   "https://www.ft.lk/a/b/1-798581"
+  ],
+  "lkt2": [
+   "Scanned Document",
+   "https://www.treasury.gov.lk/api/file/7c36bb1f-1dca-4b9d-8ff3-a3da2e63a85f#page=22"
+  ],
+  "caas0": [
+   "Canada-ASEAN Free Trade Agreement",
+   "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/asean-anase/fta-ale/negotiations-negociations.aspx?lang=eng"
+  ],
+  "euas0": [
+   "EU trade relations with Association of South East Asian Nations (ASEAN)",
+   "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/association-south-east-asian-nations-asean_en?prefLang=sl"
+  ],
+  "eua0": [
+   "EU trade relations with Australia",
+   "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/australia_en"
+  ],
+  "eanz0": [
+   "New Zealand MFAT · Briefing to incoming ministers, Customs Union talks",
+   "https://www.mfat.govt.nz/assets/About-us-Corporate/MFAT-corporate-publications/Briefings-to-incoming-Ministers/BIM-July-2019-AMTEG_for-public-release.pdf#page=21"
+  ],
+  "ftaind0": [
+   "Minister of Foreign Affairs - Briefing book",
+   "https://international.canada.ca/en/global-affairs/corporate/transparency/briefing-documents/briefing-books/2025-05-foreign-affairs"
+  ],
+  "can0": [
+   "Joint Statement on the conclusion of negotiations for the Canada-India Comprehensive Economic Partnership Agreement",
+   "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/india-inde/cepa-apeg/2026-12-12-joint-statement.aspx?lang=eng"
+  ],
+  "eain0": [
+   "India PIB · EAEU FTA terms of reference",
+   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2158480&lang=2&reg=48"
+  ],
+  "ipu0": [
+   "The EU-India trade agreement",
+   "https://commission.europa.eu/topics/trade/eu-india-trade-agreement_en"
+  ],
+  "euin0": [
+   "EU trade relations with India",
+   "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india_en?prefLang=ru"
+  ],
+  "euid0": [
+   "Factsheet: EU-Indonesia Comprehensive Economic Partnership Agreement - Main benefits - Trade and Economic Security",
+   "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/indonesia/eu-indonesia-agreements/factsheets/factsheet-eu-indonesia-comprehensive-economic-partnership-agreement-main-benefits-0_en"
+  ],
+  "jpb2": [
+   "日・バングラデシュEPA、日本の国会承認が完了、発効への手続き進展(バングラデシュ、日本)",
+   "https://www.jetro.go.jp/biznews/2026/12/cf241f968749f29a.html"
+  ],
+  "pacific0": [
+   "Canada-Japan Economic Partnership Agreement",
+   "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/japan-japon/fta-ale/background-contexte.aspx?lang=eng"
+  ],
+  "jpk1": [
+   "Japan MOFA · Bilateral EPA negotiations and suspension",
+   "https://www.mofa.go.jp/mofaj/press/release/24/3/pdfs/0330_10_01.pdf#page=14"
+  ],
+  "eukrd0": [
+   "Agreement on Digital Trade between the European Union and the Republic of Korea - Consilium",
+   "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?docLanguage=en&id=2025030"
+  ],
+  "krmy1": [
+   "Ministry of Investment, Trade and Industry",
+   "https://www.miti.gov.my/index.php/announcements/view/954"
+  ],
+  "eumy0": [
+   "EU trade relations with Malaysia",
+   "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/malaysia_en?prefLang=uk"
+  ],
+  "brunei0": [
+   "Malaysia Free Trade Agreement",
+   "https://ustr.gov/trade-agreements/other-agreements/malaysia-fta"
+  ],
+  "krmn1": [
+   "S. Korea, Mongolia reach agreement in principle on CEPA",
+   "https://en.yna.co.kr/view/AEN20260709009100320"
+  ],
+  "phn0": [
+   "Canada-Philippines Free Trade Agreement",
+   "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/philippines/fta-ale/background-contexte.aspx?lang=eng"
+  ],
+  "caph0": [
+   "Canada concludes negotiations for two new free trade agreements with the Philippines and ASEAN – unlocking greater access to",
+   "https://www.pm.gc.ca/en/news/news-releases/2026/11/14/canada-concludes-negotiations-two-new-free-trade-agreements"
+  ],
+  "chphil0": [
+   "Negotiated Free Trade Agreements (FTAs) to Further Business and Trade Opportunities^243",
+   "https://mirror.pco.gov.ph/wp-content/uploads/2025/07/PRP%202022-2025.pdf#page=201"
+  ],
+  "cans0": [
+   "Canada-Singapore Free Trade Agreement Negotiations",
+   "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/singapore-singapour/fta-ale/background-contexte.aspx?lang=eng"
+  ],
+  "eusing0": [
+   "EU–Singapore Digital Trade Agreement enters into force",
+   "https://policy.trade.ec.europa.eu/news/eu-singapore-digital-trade-agreement-enters-force-2026-02-02_en?prefLang=uk"
+  ],
+  "cpe0": [
+   "Canada · Thailand FTA negotiating objectives",
+   "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/thailand-thailande/fta-ale/negotiations.aspx?lang=eng"
+  ],
+  "ueuth1": [
+   "Report of the 10th round of negotiations",
+   "https://circabc.europa.eu/rest/download/349ddcf1-bd71-42e3-9051-18172e21f4d4#page=1"
+  ],
+  "eath1": [
+   "EU trade relations with Thailand",
+   "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/thailand_en"
+  ],
+  "ttri0": [
+   "USTR · 2007 report on Thailand, FTA negotiations",
+   "https://ustr.gov/archive/assets/Document_Library/Reports_Publications/2007/2007_NTE_Report/asset_upload_file624_10985.pdf#page=1"
+  ],
+  "nafta0": [
+   "North American Free Trade Agreement (NAFTA)",
+   "https://ustr.gov/about-us/policy-offices/press-office/ustr-archives/north-american-free-trade-agreement-nafta"
+  ],
+  "usmx0": [
+   "Free Trade Agreements",
+   "https://www.ustr.gov/issue-areas/industry-manufacturing/industrial-tariffs/free-trade-agreements"
+  ],
+  "sgpa0": [
+   "Pacific Alliance-Singapore Free Trade Agreement (PASFTA)",
+   "https://www.meti.gov.sg/trade-international-economic-relations/agreements-/pacific-alliance-singapore-free-trade-agreement--pasfta-/"
+  ],
+  "pact1": [
+   "Canada · Treaty register, Canada–Chile FTA",
+   "https://www.treaty-accord.gc.ca/details.aspx?Lang=eng&id=100676&wbdisable=false"
+  ],
+  "caft0": [
+   "Canada-Chile Free Trade Agreement",
+   "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/chile-chili/index.aspx?lang=eng"
+  ],
+  "bica1": [
+   "WTO · Canada–Peru",
+   "https://rtais.wto.org/UI/PublicShowRTAIDCard.aspx?rtaid=672"
+  ],
+  "uspe0": [
+   "Peru Trade Promotion Agreement",
+   "https://www.ustr.gov/trade-agreements/free-trade-agreements/peru-tpa"
+  ],
+  "per0": [
+   "Chile Free Trade Agreement",
+   "https://www.ustr.gov/trade-agreements/free-trade-agreements/chile-fta"
+  ],
+  "mxpe1": [
+   "WTO · Mexico–Peru",
+   "https://rtais.wto.org/UI/PublicShowRTAIDCard.aspx?rtaid=662"
+  ],
+  "mxc1": [
+   "WTO · Chile–Mexico",
+   "https://rtais.wto.org/UI/PublicShowRelAgreement.aspx?rtaid=80"
+  ],
+  "bicl1": [
+   "Acuerdos Comerciales del Perú",
+   "https://www.acuerdoscomerciales.gob.pe/en_vigencia/Chile/Textos_Acuerdo.html"
+  ],
+  "caeu0": [
+   "EU trade relations with Canada",
+   "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/canada_en?trk=article-ssr-frontend-pulse_little-text-block"
+  ],
+  "euperu2": [
+   "Trade Agreement between the European Union and its Member States, of the one part, and Colombia and Peru, of the other part -",
+   "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?id=2011057"
+  ],
+  "euchile0": [
+   "EU-Chile",
+   "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/chile/eu-chile-agreement_en?prefLang=hu"
+  ],
+  "eumx0": [
+   "EU's Global Agreement with Mexico",
+   "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/mexico/eu-mexico-agreement/factsheet-eu-mexico-modernised-global-agreement-general-benefits_en?prefLang=lt"
+  ],
+  "euus0": [
+   "EU negotiating texts in TTIP",
+   "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/united-states/eu-negotiating-texts-ttip_en?prefLang=da"
+  ],
+  "twcn4": [
+   "Sixteen Years After the Signing of the ECFA, Cross-Strait Economic and Trade Relations Have Undergone Structural Changes",
+   "https://www.mac.gov.tw/en/News_Content.aspx?n=2BA0753CBE348412&s=9C9D3224A8F470BA"
+  ],
+  "depa0": [
+   "DEPA text and resources",
+   "https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-in-force/digital-economy-partnership-agreement-depa/depa-text-and-resources"
+  ],
+  "ur2": [
+   "USTR · Bangladesh reciprocal agreement",
+   "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/february/ambassador-greer-signs-united-states-bangladesh-agreement-reciprocal-trade"
+  ],
+  "ur3": [
+   "Ambassador Greer Oversees Signing of U.S.-Taiwan Agreement on Reciprocal Trade",
+   "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/february/ambassador-greer-oversees-signing-us-taiwan-agreement-reciprocal-trade?trk=public_post_comment-text"
+  ],
+  "ur4": [
+   "Ambassador Greer Issues Statement on President Trump Announcing a Trade Deal with Indonesia",
+   "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/february/ambassador-greer-issues-statement-president-trump-announcing-trade-deal-indonesia"
+  ],
+  "icn0": [
+   "USTR · Indonesia",
+   "https://ustr.gov/sites/default/files/files/Press/Releases/2026/National%20Trade%20Estimate%20Report%202026.pdf#page=287"
+  ],
+  "rmm21": [
+   "Shanghai government · RCEP and China",
+   "https://english.shanghai.gov.cn/cmsres/54/54fd45ebebf7461ba4a9ec941f44d4ad/b95fe0e61ab24596c487412754e42478.pdf#page=40"
+  ],
+  "idpe20": [
+   "Peru · Indonesia CEPA",
+   "https://acuerdoscomerciales.gob.pe/Por_entrar_Vigencia/Indonesia/Textos_acuerdo.html"
+  ],
+  "phEU20": [
+   "EEAS · EU–Philippines negotiations",
+   "https://www.eeas.europa.eu/delegations/philippines/eu-and-philippines-reach-substantial-agreement-free-trade-agreement_en"
+  ],
+  "ttip20": [
+   "Joint Statement on a United States-European Union framework on an agreement on reciprocal, fair and balanced trade - Trade an",
+   "https://policy.trade.ec.europa.eu/news/joint-statement-united-states-european-union-framework-agreement-reciprocal-fair-and-balanced-trade-2025-08-21_en?prefLang=pl"
+  ],
+  "twcn20": [
+   "Mainland Affairs Council, Republic of China (Taiwan)",
+   "https://www.mac.gov.tw/EN/News_Content.aspx?n=69EE7CEA8C7550BB&s=FD1ADAC687DF1AC0&sms=D6D0A9E658098CA2"
+  ],
+  "eamn20": [
+   "EAEU · Mongolia interim agreement, treaty record",
+   "https://docs.eaeunion.org/en/documents/238/10063/"
+  ],
+  "eaid24": [
+   "РФ ожидает вступления в силу соглашения о свободной торговле между ЕАЭС и Индонезией в 2027г - Оверчук - Россия",
+   "https://www.interfax-russia.ru/rossiya-i-mir/rf-ozhidaet-vstupleniya-v-silu-soglasheniya-o-svobodnoy-torgovle-mezhdu-eaes-i-indoneziey-v-2027g-overchuk"
+  ],
+  "urt0": [
+   "Ambassador Greer Issues Statement on U.S. Trade Deals with Southeast Asian Countries",
+   "https://ustr.gov/about/policy-offices/press-office/press-releases/2025/october/ambassador-greer-issues-statement-us-trade-deals-southeast-asian-countries"
+  ],
+  "nzis0": [
+   "South Pacific Regional Trade and Economic Co-operation Agreement (SPARTECA)",
+   "https://www.customs.govt.nz/information-releases-and-legislation/legislation/international-agreements/free-trade-agreements/south-pacific-regional-trade-and-economic-co-operation-agreement-sparteca"
+  ],
+  "foot0": [
+   "Third RCEP Summit · Joint leaders’ statement",
+   "https://asean.org/wp-content/uploads/2019/11/FINAL-RCEP-Joint-Leaders-Statement-for-3rd-RCEP-Summit.pdf#page=1"
+  ],
+  "nkr0": [
+   "Tariff Finder - PH-KR FTA",
+   "https://finder.tariffcommission.gov.ph/phkrfta"
+  ],
+  "mmx0": [
+   "USTR Suspends Trade Engagement with Burma following Military Coup and Violence against Civilians",
+   "https://www.ustr.gov/about-us/policy-offices/press-office/press-releases/2021/march/ustr-suspends-trade-engagement-burma-following-military-coup-and-violence-against-civilians"
+  ],
+  "krmex0": [
+   "Free trade negotiations with Mexico resumed after 14 years : Korea.net : The official website of the Republic of Korea",
+   "https://www.korea.net/NewsFocus/policies/view?articleId=211443"
+  ],
+  "vnold0": [
+   "VN, Laos sign new Trade Agreement",
+   "https://en.baochinhphu.vn/vn-laos-sign-new-trade-agreement-11122507.htm"
+  ],
+  "vnold3": [
+   "Notification on the implementation of preferential tariff between Laos-Vietnam starting from 2016 in accordance with Laos-Vie",
+   "https://laotradeportal.gov.la/en-gb/site/display/959"
+  ],
+  "rit0": [
+   "RCEP Secretariat · Parties implementing the agreement",
+   "https://rcepsec.org/wp-content/uploads/2026/07/R06-List-of-RCEP-Parties-Implementing-the-Agreement.pdf#page=1"
+  ],
+  "hn260": [
+   "Réunions de la Commission de l'Accord de partenariat transpacifique global et progressif (PTPGP)",
+   "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cptpp-ptpgp/backgrounder_commission-document_information_commission.aspx?lang=fra"
+  ],
+  "south0": [
+   "India · Parliamentary record, trade with Pakistan",
+   "https://www.mea.gov.in/Portal/ForeignRelation/Bilateral_Brief_POK_feb_2020.pdf#page=4"
+  ],
+  "indiaNZ20": [
+   "NZ & India launch Comprehensive FTA negotiations",
+   "https://www.beehive.govt.nz/release/nz-india-launch-comprehensive-fta-negotiations"
+  ],
+  "indopak0": [
+   "Pakistan - Ditjen PPI",
+   "https://ditjenppi.kemendag.go.id/bilateral/asiaselatan-tengah-timur/pakistan"
+  ],
+  "ais0": [
+   "Eurasian Economic Union-Singapore FTA (EAEUSFTA)",
+   "https://www.meti.gov.sg/trade-international-economic-relations/agreements-/eurasian-economic-union-singapore-fta--eaeusfta-/"
+  ],
+  "rcepwg0": [
+   "RCEP · 5th ministerial meeting, accession decision",
+   "https://rcepsec.org/wp-content/uploads/2026/09/Joint-Media-Statement-of-the-5th-RCEP-Ministers-Meeting_Adopted.pdf#page=1"
+  ],
+  "rcepwg1": [
+   "news.gov.hk - RCEP working group hailed",
+   "https://www.news.gov.hk/eng/2026/09/20260921/20260921_213720_001.html"
+  ],
+  "cptwg0": [
+   "Decision by the Commission of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership regarding the Philipp",
+   "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cptpp-ptpgp/2026-11-27-philippine.aspx?lang=eng"
+  ],
+  "cptwg1": [
+   "Joint Ministerial Statement on the occasion of the Eleventh Commission Meeting of the Comprehensive and Progressive Agreement",
+   "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cptpp-ptpgp/2026-11-26-cptpp-ptpgp.aspx?lang=eng"
+  ],
+  "wga0": [
+   "Global Economic and Trade Update for New Zealand Businesses - 24 September 2021",
+   "https://www.mfat.govt.nz/en/trade/mfat-market-reports/global-economic-and-trade-update-for-new-zealand-businesses-24-september-2021"
+  ],
+  "timor10": [
+   "ASEAN - Free Trade Area (AFTA)",
+   "https://www.meti.gov.sg/trade-international-economic-relations/agreements-/asean---free-trade-area--afta-/"
+  ],
+  "mala0": [
+   "ACFTA 3.0 protocol · Article 6",
+   "https://asean.org/wp-content/uploads/2026/10/ACFTA-3.0-Upgrade-Protocol.pdf#page=5"
+  ],
+  "mala1": [
+   "驻东盟使团大使王擎在印尼媒体发表署名文章：让开放承诺在山海间落地生根 —写在中国—东盟自贸区3.0版正式生效之际_中华人民共和国外交部",
+   "https://www.fmprc.gov.cn/gjhdq_676201/gjhdqzz_681964/zgzyjz_148230/zwbd_688978/202612/t20261202_12071591.shtml"
+  ],
+  "mala2": [
+   "China and ASEAN Sign Free Trade Area 3.0 Upgrade Protocol",
+   "https://wangwentao2.mofcom.gov.cn/Events/art/2025/art_627e2814a33f495bbed715f68f621098.html"
+  ],
+  "iss1": [
+   "India PIB · ECTA entry into force",
+   "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1880086&lang=2&reg=48"
+  ],
+  "inidgov0": [
+   "Entry into Force of the Second Protocol to Amend the Agreement Establishing the ASEAN-Australia-New Zealand Free Trade Area (",
+   "https://asean.org/entry-into-force-of-the-second-protocol-to-amend-the-agreement-establishing-the-asean-australia-new-zealand-free-trade-area-aanzfta/"
+  ],
+  "tcross0": [
+   "Chinese mainland to halt tariff cuts on Taiwan imports",
+   "https://english.scio.gov.cn/m/pressroom/2024-05/31/content_117226300.htm"
+  ],
+  "idcpt0": [
+   "Indonesia formally requests to join Trans-Pacific trade pact",
+   "https://www.reuters.com/world/asia-pacific/indonesia-formally-requests-join-trans-pacific-trade-pact-2024-09-25/"
+  ],
+  "caind0": [
+   "India PIB · 5th ministerial dialogue, Canada",
+   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1805113&lang=2&reg=48"
+  ],
+  "krinc0": [
+   "IK-CEPA",
+   "https://ftasupportcenter.kemendag.go.id/ik-cepa"
+  ],
+  "asaind0": [
+   "India · Parliamentary answer on ASEAN FTA",
+   "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5528_AmIjvb.pdf?source=lsapps#page=1"
+  ],
+  "asjap0": [
+   "4022 Outline of the ASEAN-Japan Comprehensive Economic Partnership Agreement (FAQ) : Japan Customs",
+   "https://www.customs.go.jp/english/c-answer_e/keizairenkei/4022_e.htm"
+  ],
+  "askor1": [
+   "ASEAN · Thailand accession to the Korea goods agreement",
+   "https://dev.agreement.asean.org/dialogue-partners/framework-agreement-on-comprehensive-economic-cooperation-among-the-governments-of-the-member-countries-of-the-association-of-southeast-asian-nations-and-the-republic-of-korea/protocol-on-the-accession-of-the-kingdom-of-thailand-to-the-agreement-on-trade-in-goods-under-the-framework-agreement-on-comprehensive-economic-cooperation-among-the-governments-of-the-member-countrie/"
+  ],
+  "askor3": [
+   "WTO · ASEAN–Korea",
+   "https://rtais.wto.org/UI/PublicShowRTAIDCard.aspx?rtaid=169"
+  ],
+  "aschn0": [
+   "ASEAN-China Free Trade Area (ACFTA)",
+   "https://asean.org/wp-content/uploads/2011/11/AEC-Handbook-for-business.pdf#page=125"
+  ],
+  "apm0": [
+   "Ази, номхон далайн худалдааны хэлэлцээр – Invest Mongolia",
+   "https://investmongolia.gov.mn/%D0%B0%D0%B7%D0%B8-%D0%BD%D0%BE%D0%BC%D1%85%D0%BE%D0%BD-%D0%B4%D0%B0%D0%BB%D0%B0%D0%B9%D0%BD-%D1%85%D1%83%D0%B4%D0%B0%D0%BB%D0%B4%D0%B0%D0%B0%D0%BD%D1%8B-%D1%85%D1%8D%D0%BB%D1%8D%D0%BB%D1%86%D1%8D/"
+  ],
+  "AANZ": [
+   "Australian DFAT · AANZFTA chronology",
+   "https://www.dfat.gov.au/trade/agreements/in-force/aanzfta/Pages/asean-australia-new-zealand-fta-timeline"
+  ],
+  "TPP": [
+   "New Zealand MFAT · TPP depositary",
+   "https://www.mfat.govt.nz/en/about-us/who-we-are/treaties/trans-pacific-partnership-agreement-tpp"
+  ],
+  "AUS": [
+   "Australian DFAT · CPTPP",
+   "https://www.dfat.gov.au/trade/agreements/in-force/cptpp/comprehensive-and-progressive-agreement-for-trans-pacific-partnership"
+  ],
+  "CPT": [
+   "Japan Customs · CPTPP, answer 4052",
+   "https://www.customs.go.jp/english/c-answer_e/pdf/FAX4052e.pdf#page=1"
+  ],
+  "PAC": [
+   "Australian Border Force · PACER Plus",
+   "https://www.abf.gov.au/importing-exporting-and-manufacturing/fta/free-trade-agreements/pacer-plus"
+  ],
+  "NAU": [
+   "New Zealand MFAT · PACER Plus",
+   "https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-in-force/pacer-plus/overview"
+  ],
+  "R0": [
+   "New Zealand MFAT · RCEP",
+   "https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-in-force/regional-comprehensive-economic-partnership-rcep/rcep-overview?l=61"
+  ],
+  "RJ": [
+   "Japan Customs · RCEP, answer 4055",
+   "https://www.customs.go.jp/english/c-answer_e/keizairenkei/4055_e.htm"
+  ],
+  "RM": [
+   "Japan Customs · RCEP guide",
+   "https://www.customs.go.jp/english/epa/rcep/rcep.html"
+  ],
+  "RT": [
+   "Japan MOFA · RCEP chapter 20",
+   "https://www.mofa.go.jp/mofaj/gaiko/treaty/pdfs/B-R4-001_4.pdf#page=5"
+  ],
+  "S0": [
+   "Enterprise Singapore · PASFTA",
+   "https://www.enterprisesg.gov.sg/grow-your-business/go-global/international-agreements/free-trade-agreements/find-an-fta/pacific-alliance-singapore-free-trade-agreement"
+  ],
+  "U0": [
+   "UK government · signing",
+   "https://www.gov.uk/government/news/uk-signs-treaty-to-join-vast-indo-pacific-trade-group-as-new-data-shows-major-economic-benefits"
+  ],
+  "UX": [
+   "UK government · commencement schedule",
+   "https://www.gov.uk/government/collections/the-uk-and-the-comprehensive-and-progressive-agreement-for-trans-pacific-partnershipcptpp"
+  ],
+  "U8": [
+   "UK parliamentary record · accession",
+   "https://committees.parliament.uk/publications/46178/documents/231031/default/#page=1"
+  ],
+  "CA": [
+   "Global Affairs Canada · accession",
+   "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cptpp-ptpgp/agreement-entente.aspx?lang=eng"
+  ],
+  "D1": [
+   "Singapore ministry · DEFA factsheet, ¶5",
+   "https://isomer-user-content.by.gov.sg/1004/1cbdec3b-bfd2-4b97-9e7a-c52ca527947b/METI%20Press%20Release%20on%20the%2028th%20ASEAN%20Economic%20Community%20Council%20Meeting_14%20November%202026.pdf#page=4"
+  ],
+  "D2": [
+   "Timor-Leste · DEFA signing",
+   "https://www.mcae.gov.tl/en/informasaun/asean-member-states-officially-sign-asean-digital-economy-framework-agreement/"
+  ],
+  "HN": [
+   "CPTPP Commission · Hanoi, ¶8 and ¶11",
+   "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cptpp-ptpgp/2026-11-26-cptpp-ptpgp.aspx?lang=eng"
+  ],
+  "WTO": [
+   "WTO RTA-IS · All notified agreements, search by signatories",
+   "https://rtais.wto.org/ui/PublicAllRTAList.aspx"
+  ],
+  "ADB": [
+   "ADB ARIC · FTA register, filtered to relevant instruments",
+   "https://aric.adb.org/database/fta-status"
+  ]
+ },
+ "cohorts": {
+  "ANZ": {
+   "2010-01-01": "BN MY MM NZ PH SG VN",
+   "2010-03-12": "TH",
+   "2011-01-01": "LA",
+   "2011-01-04": "KH",
+   "2012-01-10": "ID"
+  },
+  "TPP": {
+   "pending": "BN CA CL JP MY MX NZ PE SG US VN"
+  },
+  "PAC": {
+   "2020-12-13": "CK KI NZ NU WS SB TO",
+   "2022-04-03": "TV",
+   "2022-10-11": "VU",
+   "pending": "NR"
+  },
+  "CPT": {
+   "2018-12-30": "CA JP MX NZ SG",
+   "2019-01-14": "VN",
+   "2021-09-19": "PE",
+   "2022-11-29": "MY",
+   "2023-02-21": "CL",
+   "2023-07-12": "BN"
+  },
+  "RCEP": {
+   "2022-01-01": "AU BN KH LA NZ SG TH VN CN",
+   "2022-02-01": "KR",
+   "2022-03-18": "MY",
+   "2023-01-02": "ID",
+   "2023-06-02": "PH",
+   "pending": "MM"
+  },
+  "PAS": {
+   "2025-05-03": "CL PE",
+   "pending": "CO MX"
+  },
+  "UK": {
+   "2024-12-15": "BN CL JP MY NZ PE SG VN",
+   "2024-12-24": "AU",
+   "2026-06-22": "MX",
+   "2026-09-01": "CA"
+  }
+ }
+}
